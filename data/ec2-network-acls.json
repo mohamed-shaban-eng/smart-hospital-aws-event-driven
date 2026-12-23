@@ -1,0 +1,68 @@
+{
+  "000000000000/us-east-1::acl-c460cb31fb6b31048" : {
+    "networkAclId" : "acl-c460cb31fb6b31048",
+    "vpcId" : "vpc-fb39587624bc3ffaa",
+    "ownerId" : "000000000000",
+    "region" : "us-east-1",
+    "entries" : [ {
+      "ruleNumber" : 100,
+      "protocol" : "-1",
+      "ruleAction" : "allow",
+      "egress" : false,
+      "cidrBlock" : "0.0.0.0/0",
+      "ipv6CidrBlock" : null,
+      "icmpType" : null,
+      "icmpCode" : null,
+      "portRangeFrom" : null,
+      "portRangeTo" : null
+    }, {
+      "ruleNumber" : 32767,
+      "protocol" : "-1",
+      "ruleAction" : "deny",
+      "egress" : false,
+      "cidrBlock" : "0.0.0.0/0",
+      "ipv6CidrBlock" : null,
+      "icmpType" : null,
+      "icmpCode" : null,
+      "portRangeFrom" : null,
+      "portRangeTo" : null
+    }, {
+      "ruleNumber" : 100,
+      "protocol" : "-1",
+      "ruleAction" : "allow",
+      "egress" : true,
+      "cidrBlock" : "0.0.0.0/0",
+      "ipv6CidrBlock" : null,
+      "icmpType" : null,
+      "icmpCode" : null,
+      "portRangeFrom" : null,
+      "portRangeTo" : null
+    }, {
+      "ruleNumber" : 32767,
+      "protocol" : "-1",
+      "ruleAction" : "deny",
+      "egress" : true,
+      "cidrBlock" : "0.0.0.0/0",
+      "ipv6CidrBlock" : null,
+      "icmpType" : null,
+      "icmpCode" : null,
+      "portRangeFrom" : null,
+      "portRangeTo" : null
+    } ],
+    "associations" : [ {
+      "networkAclAssociationId" : "aclassoc-51e8fe88967336618",
+      "networkAclId" : "acl-c460cb31fb6b31048",
+      "subnetId" : "subnet-07638770525336acb"
+    }, {
+      "networkAclAssociationId" : "aclassoc-788959c565453cfc9",
+      "networkAclId" : "acl-c460cb31fb6b31048",
+      "subnetId" : "subnet-b12278dba5933d08b"
+    }, {
+      "networkAclAssociationId" : "aclassoc-dc86a98b91a43fbea",
+      "networkAclId" : "acl-c460cb31fb6b31048",
+      "subnetId" : "subnet-247a7269ece63bb99"
+    } ],
+    "tags" : [ ],
+    "default" : true
+  }
+}

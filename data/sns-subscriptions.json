@@ -1,0 +1,29 @@
+{
+  "000000000000/sub::us-east-1::arn:aws:sns:us-east-1:000000000000:emergency-alerts:704d8cbc-727d-4309-96ba-94d68ae34276" : {
+    "accountId" : "000000000000",
+    "SubscriptionArn" : "arn:aws:sns:us-east-1:000000000000:emergency-alerts:704d8cbc-727d-4309-96ba-94d68ae34276",
+    "TopicArn" : "arn:aws:sns:us-east-1:000000000000:emergency-alerts",
+    "Protocol" : "sqs",
+    "Endpoint" : "arn:aws:sqs:us-east-1:000000000000:ERStaffQueue",
+    "Owner" : "000000000000",
+    "Attributes" : { }
+  },
+  "000000000000/sub::us-east-1::arn:aws:sns:us-east-1:000000000000:emergency-alerts:17aeca15-02ca-470d-af93-0670d6cd40b8" : {
+    "accountId" : "000000000000",
+    "SubscriptionArn" : "arn:aws:sns:us-east-1:000000000000:emergency-alerts:17aeca15-02ca-470d-af93-0670d6cd40b8",
+    "TopicArn" : "arn:aws:sns:us-east-1:000000000000:emergency-alerts",
+    "Protocol" : "sqs",
+    "Endpoint" : "arn:aws:sqs:us-east-1:000000000000:LabStaffQueue",
+    "Owner" : "000000000000",
+    "Attributes" : { }
+  },
+  "000000000000/sub::us-east-1::arn:aws:sns:us-east-1:000000000000:emergency-alerts:c2f3d838-aa2a-4986-91a1-e248666db09a" : {
+    "accountId" : "000000000000",
+    "SubscriptionArn" : "arn:aws:sns:us-east-1:000000000000:emergency-alerts:c2f3d838-aa2a-4986-91a1-e248666db09a",
+    "TopicArn" : "arn:aws:sns:us-east-1:000000000000:emergency-alerts",
+    "Protocol" : "sqs",
+    "Endpoint" : "arn:aws:sqs:us-east-1:000000000000:PharmacyStaffQueue",
+    "Owner" : "000000000000",
+    "Attributes" : { }
+  }
+}

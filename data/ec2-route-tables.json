@@ -1,0 +1,46 @@
+{
+  "000000000000/us-east-1::rtb-c62faea6b69232e8a" : {
+    "routeTableId" : "rtb-c62faea6b69232e8a",
+    "vpcId" : "vpc-fb39587624bc3ffaa",
+    "ownerId" : "000000000000",
+    "region" : "us-east-1",
+    "routes" : [ {
+      "destinationCidrBlock" : "172.31.0.0/16",
+      "destinationIpv6CidrBlock" : null,
+      "destinationPrefixListId" : null,
+      "gatewayId" : "local",
+      "instanceId" : null,
+      "instanceOwnerId" : null,
+      "natGatewayId" : null,
+      "networkInterfaceId" : null,
+      "egressOnlyInternetGatewayId" : null,
+      "vpcPeeringConnectionId" : null,
+      "transitGatewayId" : null,
+      "state" : "active",
+      "origin" : "CreateRouteTable"
+    }, {
+      "destinationCidrBlock" : "0.0.0.0/0",
+      "destinationIpv6CidrBlock" : null,
+      "destinationPrefixListId" : null,
+      "gatewayId" : "igw-35c8539bd76935e99",
+      "instanceId" : null,
+      "instanceOwnerId" : null,
+      "natGatewayId" : null,
+      "networkInterfaceId" : null,
+      "egressOnlyInternetGatewayId" : null,
+      "vpcPeeringConnectionId" : null,
+      "transitGatewayId" : null,
+      "state" : "active",
+      "origin" : "CreateRoute"
+    } ],
+    "associations" : [ {
+      "routeTableAssociationId" : "rtbassoc-4fc135bc881b37669",
+      "routeTableId" : "rtb-c62faea6b69232e8a",
+      "subnetId" : null,
+      "gatewayId" : null,
+      "main" : true,
+      "associationState" : "associated"
+    } ],
+    "tags" : [ ]
+  }
+}

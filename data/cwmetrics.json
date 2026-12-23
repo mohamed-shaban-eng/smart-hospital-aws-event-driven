@@ -1,0 +1,1487 @@
+{
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=LabStaffQueue::0001798018680::1d6149b1-3579-4d42-acc6-b9ccf990a4bf" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=LabStaffQueue::0001798018620::a5597861-575c-4b02-987e-d9770463a621" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 12.0,
+    "sampleCount" : 1.0,
+    "sum" : 12.0,
+    "minimum" : 12.0,
+    "maximum" : 12.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=PharmacyStaffQueue::0001798018620::2e4a8cdc-8ba9-419a-8b33-0d24ad9feef3" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 1.0,
+    "sampleCount" : 2.0,
+    "sum" : 1.0,
+    "minimum" : 0.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=PharmacyStaffQueue::0001798018800::380ac35d-96b4-4485-9e33-f3ac9f3b0a5f" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=PharmacyStaffQueue::0001798018620::ff5fb20c-9f9e-47be-9c85-b8dadb990fae" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=PharmacyStaffQueue::0001798018800::73f2b63b-00bf-49d3-8667-130d08403d14" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=ERStaffQueue::0001798018680::1d444c18-08f9-407c-a137-db9b18c5910f" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=LabStaffQueue::0001798018680::58278946-06ba-4317-a1d2-e25ebc9d156b" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::SentMessageSize::QueueName=PharmacyStaffQueue::0001798018620::d7888054-d51f-4fa4-a1e4-fa0e8b37f3fb" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "SentMessageSize",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 934.0,
+    "sampleCount" : 1.0,
+    "sum" : 934.0,
+    "minimum" : 934.0,
+    "maximum" : 934.0,
+    "unit" : "Bytes"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=LabStaffQueue::0001798018800::a6f3d14b-4e21-4433-9e53-d786557ad676" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=LabStaffQueue::0001798018620::26a8a4f1-2ab8-4b10-90a4-f5692057e131" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=PharmacyStaffQueue::0001798018740::daac2c8d-12e3-4f08-8271-cb308171b76d" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=ERStaffQueue::0001798018800::99289fbe-6937-4633-bd77-7f205c206cbb" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=PharmacyStaffQueue::0001798018620::30c89b3b-3bd7-4721-bf1f-ff2d0bfd60a4" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 12.0,
+    "sampleCount" : 1.0,
+    "sum" : 12.0,
+    "minimum" : 12.0,
+    "maximum" : 12.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=ERStaffQueue::0001798018620::9c8351bf-20cc-4757-a8e8-fbd1c583b5b6" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 1.0,
+    "sampleCount" : 2.0,
+    "sum" : 1.0,
+    "minimum" : 0.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=ERStaffQueue::0001798018620::4fc67345-0391-478b-87da-51b1e280807e" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 1.0,
+    "sampleCount" : 2.0,
+    "sum" : 1.0,
+    "minimum" : 0.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=LabStaffQueue::0001798018620::1ba557f2-e490-418f-ab70-df9a02dd0d12" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 1.0,
+    "sampleCount" : 2.0,
+    "sum" : 1.0,
+    "minimum" : 0.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=LabStaffQueue::0001798018620::22024e70-24b1-44d5-ab9f-cc8141adf548" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=PharmacyStaffQueue::0001798018800::44fbc54d-3a4b-4bbd-9027-f39843bddfdc" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=PharmacyStaffQueue::0001798018680::04b0043d-fb85-4467-af3c-6e3da7de3fc7" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=PharmacyStaffQueue::0001798018680::d2f86693-323a-4504-825d-a9163a46e051" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=PharmacyStaffQueue::0001798018800::fa65ed5b-db16-4a89-8985-1b3c11bca1de" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=PharmacyStaffQueue::0001798018620::eee6cd8a-d73b-4bb8-ab55-8668a52edcf9" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=ERStaffQueue::0001798018620::c664fc21-d213-43ad-aec3-fed560b1d1de" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=PharmacyStaffQueue::0001798018680::5a2eb284-3331-402a-b42a-c6951fb0c66e" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=PharmacyStaffQueue::0001798018740::6f250c8d-3dc0-4bfc-87e5-98164461c0d6" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=PharmacyStaffQueue::0001798018680::a304c68f-b4b5-434f-b601-e550908e9467" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=ERStaffQueue::0001798018740::fb2fa657-9274-41d3-ab25-c2c0b9dd50d6" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::SentMessageSize::QueueName=ERStaffQueue::0001798018620::1aa5cac0-b834-46ec-9f15-622d96a2144e" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "SentMessageSize",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 934.0,
+    "sampleCount" : 1.0,
+    "sum" : 934.0,
+    "minimum" : 934.0,
+    "maximum" : 934.0,
+    "unit" : "Bytes"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=PharmacyStaffQueue::0001798018800::f9120dca-8d77-493d-ac67-7310156a0c7a" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 192.0,
+    "sampleCount" : 1.0,
+    "sum" : 192.0,
+    "minimum" : 192.0,
+    "maximum" : 192.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=ERStaffQueue::0001798018800::da31aaf1-9058-4c4b-a563-4cf6a0f82bc5" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 192.0,
+    "sampleCount" : 1.0,
+    "sum" : 192.0,
+    "minimum" : 192.0,
+    "maximum" : 192.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=LabStaffQueue::0001798018800::f022c0de-48e4-4877-bea5-35b0359fb555" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=LabStaffQueue::0001798018800::1ee8210a-0ed4-4b75-abea-f7c39c6b4d9c" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=ERStaffQueue::0001798018800::0da87f35-9c91-4a8d-bfb3-9ebe0b033079" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=LabStaffQueue::0001798018740::de4e8cf2-1af7-4977-ba49-75cb6c79bb98" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=PharmacyStaffQueue::0001798018740::7ae710fb-22de-44a2-8cc2-11af4c02521e" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 132.0,
+    "sampleCount" : 1.0,
+    "sum" : 132.0,
+    "minimum" : 132.0,
+    "maximum" : 132.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=PharmacyStaffQueue::0001798018740::0b07bbc9-feea-4ee5-9a48-595bd83c1306" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=LabStaffQueue::0001798018620::38da488b-aee2-4a2b-97e2-d04ab9752e7e" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=LabStaffQueue::0001798018800::fbe1a5dc-83c3-4b6d-beb0-ecda82a63d53" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=ERStaffQueue::0001798018740::5c0c72d7-3a0d-4703-b99b-3a8028e077d0" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=PharmacyStaffQueue::0001798018620::3a6aab8f-fef9-4c9e-b5b7-59872c8bc6fa" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=ERStaffQueue::0001798018740::f4c4dca4-1fcc-4aaf-a119-b6a222657791" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=ERStaffQueue::0001798018680::2b55f6f1-e1e8-4f6c-94b1-10838154a9ce" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=PharmacyStaffQueue::0001798018620::c9a003c5-dbff-4791-850f-5573b15354ae" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=PharmacyStaffQueue::0001798018740::9e975ff4-9427-4320-8333-1295e3384f76" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=ERStaffQueue::0001798018680::97cdee04-f4d1-4399-8949-7a7e0ff5d333" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 72.0,
+    "sampleCount" : 1.0,
+    "sum" : 72.0,
+    "minimum" : 72.0,
+    "maximum" : 72.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=LabStaffQueue::0001798018620::54e1c9ac-bc4b-47ef-91e7-c487689372af" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 1.0,
+    "sampleCount" : 2.0,
+    "sum" : 1.0,
+    "minimum" : 0.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=ERStaffQueue::0001798018620::4bac1079-e8f7-40ad-8fb1-ea3684723fcc" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=ERStaffQueue::0001798018740::48d54307-2475-4e53-a019-c8014a6f5cbb" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=PharmacyStaffQueue::0001798018680::4e10ebae-704a-4aa3-95ee-019b40f111a7" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=LabStaffQueue::0001798018800::4fcab80b-c3a8-45ac-a059-9312208305dd" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=ERStaffQueue::0001798018620::55635597-9d18-4638-9fc4-350c208650ce" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=PharmacyStaffQueue::0001798018740::404cc54c-9066-4b64-8e55-2b6f16e866a4" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=ERStaffQueue::0001798018740::7bb50430-4fbb-4796-9dc8-c9dcecb91a5d" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=LabStaffQueue::0001798018680::0218bb75-e571-413c-b296-0b195ee2fa22" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=LabStaffQueue::0001798018800::13842c56-8b7d-40c5-807f-e89e73ac8eb8" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=PharmacyStaffQueue::0001798018800::f7541a35-5549-4781-a0ba-32fb88517c1c" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::SentMessageSize::QueueName=LabStaffQueue::0001798018620::9183328e-3a62-41dd-bd64-b61ea0b29985" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "SentMessageSize",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 934.0,
+    "sampleCount" : 1.0,
+    "sum" : 934.0,
+    "minimum" : 934.0,
+    "maximum" : 934.0,
+    "unit" : "Bytes"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=PharmacyStaffQueue::0001798018740::24cbae85-84b8-49a7-b29c-27f188876150" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=ERStaffQueue::0001798018680::e50f0e58-1617-4514-a374-c908b1e78eb3" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=LabStaffQueue::0001798018680::1214d297-bb3b-4366-a26d-c38436bc9d9b" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=PharmacyStaffQueue::0001798018800::2d7811e1-af95-4ad3-97ae-dc60d78c4207" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=PharmacyStaffQueue::0001798018680::8e88c26a-163f-4fcb-a748-370244ecd05a" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=LabStaffQueue::0001798018740::0dbeda43-d72d-4368-868f-267e72693a37" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=ERStaffQueue::0001798018620::842d4c65-2240-4a68-a3e6-ea5b25c2b7cb" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=LabStaffQueue::0001798018680::9ab0902d-1a32-48b4-ae94-010a23b1aae5" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=PharmacyStaffQueue::0001798018740::03b08d04-f12b-4017-98dd-52329cf97b2e" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=LabStaffQueue::0001798018740::c3a54bfc-be28-4bc4-abc4-751e39571caa" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=LabStaffQueue::0001798018620::a1f72b88-f141-4d3a-8a33-4f4ac68f92f9" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=LabStaffQueue::0001798018800::c6d98ce3-975d-439e-be4c-b9b4c8999499" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfEmptyReceives::QueueName=ERStaffQueue::0001798018740::15d813e8-69cc-47da-8efd-2ff43febbfe0" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfEmptyReceives",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=LabStaffQueue::0001798018800::71093149-2f93-49cd-a03c-b6c907b857de" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 192.0,
+    "sampleCount" : 1.0,
+    "sum" : 192.0,
+    "minimum" : 192.0,
+    "maximum" : 192.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=PharmacyStaffQueue::0001798018680::cdcae1be-fa1d-4d47-8422-ed80408a0e02" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 72.0,
+    "sampleCount" : 1.0,
+    "sum" : 72.0,
+    "minimum" : 72.0,
+    "maximum" : 72.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=ERStaffQueue::0001798018800::33472bee-927e-4146-bdc3-5f04915738a0" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesDeleted::QueueName=ERStaffQueue::0001798018680::35c3a8b5-a8e0-45e5-8fd7-bf414d258ffe" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesDeleted",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=ERStaffQueue::0001798018680::6dcd8d10-45ad-4721-b8fa-99e4b3c56df8" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=LabStaffQueue::0001798018740::0624aeda-5afd-4835-9eaf-8627495a9191" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 132.0,
+    "sampleCount" : 1.0,
+    "sum" : 132.0,
+    "minimum" : 132.0,
+    "maximum" : 132.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=ERStaffQueue::0001798018800::9a7e17c5-f4b5-407d-8c7f-d194137571e1" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=ERStaffQueue::0001798018680::fc757459-0ef9-4bf6-833f-f56db4e7b48f" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 1.0,
+    "sampleCount" : 2.0,
+    "sum" : 1.0,
+    "minimum" : 0.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=LabStaffQueue::0001798018740::f5b7463a-a49f-4aef-99aa-151c4f620625" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=PharmacyStaffQueue::0001798018680::de957362-bdd9-4cf2-8cb6-ba19ce01d8aa" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=ERStaffQueue::0001798018800::af5e9018-4634-4065-a09d-af49a9caba5f" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=PharmacyStaffQueue::0001798018800::91a1855b-b475-4ee8-8733-ec97df7b0fce" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=LabStaffQueue::0001798018620::05cf1996-4b4d-461c-afa3-b5d969925f5a" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=LabStaffQueue::0001798018740::a5ab860c-e61d-4cec-a745-635a4e17bc3b" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=ERStaffQueue::0001798018620::859dc7e3-6642-4103-acda-21762f75d174" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=LabStaffQueue::0001798018680::a8b64ea3-74b1-43cd-845f-de885ffa3ce8" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 72.0,
+    "sampleCount" : 1.0,
+    "sum" : 72.0,
+    "minimum" : 72.0,
+    "maximum" : 72.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesDelayed::QueueName=LabStaffQueue::0001798018680::5c4c1cef-3e39-421d-8900-cb5ad066db13" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesDelayed",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=LabStaffQueue::0001798018740::43603acd-1aaa-419e-b89a-ccf9e02a1948" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=ERStaffQueue::0001798018680::10dcbfee-ef28-4dde-8ed3-e8e1c97df4f4" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 1.0,
+    "sampleCount" : 1.0,
+    "sum" : 1.0,
+    "minimum" : 1.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesNotVisible::QueueName=ERStaffQueue::0001798018740::c4f7b47c-ac25-4f35-a5a0-0e3cd6428148" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesNotVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=LabStaffQueue::0001798018740::e4f44153-e628-49a7-b32c-573d62e4e988" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateNumberOfMessagesVisible::QueueName=PharmacyStaffQueue::0001798018620::d9ab3423-9659-4a81-8aad-17f67dd5206c" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateNumberOfMessagesVisible",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=ERStaffQueue::0001798018800::c850593b-624c-425e-b07f-bbcdb959fcf9" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=LabStaffQueue::0001798018680::c5e8d472-48c0-4da2-a97b-af5a638b6d3d" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "LabStaffQueue"
+    } ],
+    "timestamp" : 1798018680,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesSent::QueueName=PharmacyStaffQueue::0001798018620::663ef870-56a2-4416-a3bb-7e9f48048a53" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesSent",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "PharmacyStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 1.0,
+    "sampleCount" : 2.0,
+    "sum" : 1.0,
+    "minimum" : 0.0,
+    "maximum" : 1.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::NumberOfMessagesReceived::QueueName=ERStaffQueue::0001798018800::4f365c2c-ddc0-4ddb-94cf-a3f1ba75447d" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "NumberOfMessagesReceived",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018800,
+    "value" : 0.0,
+    "sampleCount" : 1.0,
+    "sum" : 0.0,
+    "minimum" : 0.0,
+    "maximum" : 0.0,
+    "unit" : "Count"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=ERStaffQueue::0001798018620::2185c544-e3b9-417e-b743-6be328a9bd7f" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018620,
+    "value" : 12.0,
+    "sampleCount" : 1.0,
+    "sum" : 12.0,
+    "minimum" : 12.0,
+    "maximum" : 12.0,
+    "unit" : "Seconds"
+  },
+  "000000000000/us-east-1::AWS/SQS::ApproximateAgeOfOldestMessage::QueueName=ERStaffQueue::0001798018740::378d4708-204d-4901-95a0-1fa2e9933de0" : {
+    "namespace" : "AWS/SQS",
+    "metricName" : "ApproximateAgeOfOldestMessage",
+    "dimensions" : [ {
+      "name" : "QueueName",
+      "value" : "ERStaffQueue"
+    } ],
+    "timestamp" : 1798018740,
+    "value" : 132.0,
+    "sampleCount" : 1.0,
+    "sum" : 132.0,
+    "minimum" : 132.0,
+    "maximum" : 132.0,
+    "unit" : "Seconds"
+  }
+}

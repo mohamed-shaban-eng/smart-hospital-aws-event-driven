@@ -1,0 +1,47 @@
+{
+  "000000000000/us-east-1::/000000000000/ERStaffQueue" : {
+    "queueName" : "ERStaffQueue",
+    "queueUrl" : "http://localhost:4566/000000000000/ERStaffQueue",
+    "accountId" : "000000000000",
+    "attributes" : {
+      "ReceiveMessageWaitTimeSeconds" : "0",
+      "DelaySeconds" : "0",
+      "MessageRetentionPeriod" : "345600",
+      "MaximumMessageSize" : "1048576",
+      "VisibilityTimeout" : "30"
+    },
+    "tags" : { },
+    "createdTimestamp" : "2026-12-23T09:37:24.223475808Z",
+    "lastModifiedTimestamp" : "2026-12-23T09:37:24.223476203Z"
+  },
+  "000000000000/us-east-1::/000000000000/PharmacyStaffQueue" : {
+    "queueName" : "PharmacyStaffQueue",
+    "queueUrl" : "http://localhost:4566/000000000000/PharmacyStaffQueue",
+    "accountId" : "000000000000",
+    "attributes" : {
+      "ReceiveMessageWaitTimeSeconds" : "0",
+      "DelaySeconds" : "0",
+      "MessageRetentionPeriod" : "345600",
+      "MaximumMessageSize" : "1048576",
+      "VisibilityTimeout" : "30"
+    },
+    "tags" : { },
+    "createdTimestamp" : "2026-12-23T09:37:27.821881125Z",
+    "lastModifiedTimestamp" : "2026-12-23T09:37:27.821881430Z"
+  },
+  "000000000000/us-east-1::/000000000000/LabStaffQueue" : {
+    "queueName" : "LabStaffQueue",
+    "queueUrl" : "http://localhost:4566/000000000000/LabStaffQueue",
+    "accountId" : "000000000000",
+    "attributes" : {
+      "ReceiveMessageWaitTimeSeconds" : "0",
+      "DelaySeconds" : "0",
+      "MessageRetentionPeriod" : "345600",
+      "MaximumMessageSize" : "1048576",
+      "VisibilityTimeout" : "30"
+    },
+    "tags" : { },
+    "createdTimestamp" : "2026-12-23T09:37:25.736132412Z",
+    "lastModifiedTimestamp" : "2026-12-23T09:37:25.736132564Z"
+  }
+}

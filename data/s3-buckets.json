@@ -1,0 +1,33 @@
+{
+  "000000000000/hospital-records" : {
+    "name" : "hospital-records",
+    "creationDate" : "2026-12-23T09:37:19.729656987Z",
+    "versioningStatus" : null,
+    "loggingConfiguration" : null,
+    "tags" : { },
+    "notificationConfiguration" : null,
+    "objectLockEnabled" : false,
+    "defaultRetention" : null,
+    "policy" : null,
+    "corsConfiguration" : null,
+    "lifecycleConfiguration" : null,
+    "transitionDefaultMinimumObjectSize" : null,
+    "acl" : null,
+    "encryptionConfiguration" : null,
+    "replicationConfiguration" : null,
+    "publicAccessBlockConfiguration" : null,
+    "publicAccessBlockDeleted" : false,
+    "ownershipControlsConfiguration" : "<OwnershipControls xmlns=\"http://s3.amazonaws.com/doc/2006-03-01/\"><Rule><ObjectOwnership>BucketOwnerEnforced</ObjectOwnership></Rule></OwnershipControls>",
+    "requestPaymentPayer" : null,
+    "accelerateStatus" : null,
+    "abacStatus" : null,
+    "region" : "us-east-1",
+    "serviceOwned" : false,
+    "websiteConfiguration" : null,
+    "metricsConfigurations" : null,
+    "intelligentTieringConfigurations" : null,
+    "analyticsConfigurations" : null,
+    "inventoryConfigurations" : null,
+    "versioningEnabled" : false
+  }
+}

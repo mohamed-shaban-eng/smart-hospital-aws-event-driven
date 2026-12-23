@@ -1,0 +1,54 @@
+{
+  "000000000000/TriageNurse" : {
+    "userId" : "AIDAM2AG3AEX5OMQ1XUO",
+    "userName" : "TriageNurse",
+    "path" : "/",
+    "arn" : "arn:aws:iam::000000000000:user/TriageNurse",
+    "createDate" : "2026-12-23T09:36:16.131227428Z",
+    "passwordLastUsed" : null,
+    "tags" : { },
+    "groupNames" : [ "Nurses" ],
+    "attachedPolicyArns" : [ ],
+    "inlinePolicies" : { },
+    "permissionsBoundaryArn" : null
+  },
+  "000000000000/PharmacyStaff" : {
+    "userId" : "AIDAZIIBRI4I4I6GZ7G7",
+    "userName" : "PharmacyStaff",
+    "path" : "/",
+    "arn" : "arn:aws:iam::000000000000:user/PharmacyStaff",
+    "createDate" : "2026-12-23T09:36:25.446473510Z",
+    "passwordLastUsed" : null,
+    "tags" : { },
+    "groupNames" : [ "HospitalStaff" ],
+    "attachedPolicyArns" : [ ],
+    "inlinePolicies" : { },
+    "permissionsBoundaryArn" : null
+  },
+  "000000000000/ERStaff" : {
+    "userId" : "AIDAXKS1QPUT8XC88K0F",
+    "userName" : "ERStaff",
+    "path" : "/",
+    "arn" : "arn:aws:iam::000000000000:user/ERStaff",
+    "createDate" : "2026-12-23T09:36:19.480951698Z",
+    "passwordLastUsed" : null,
+    "tags" : { },
+    "groupNames" : [ "HospitalStaff" ],
+    "attachedPolicyArns" : [ ],
+    "inlinePolicies" : { },
+    "permissionsBoundaryArn" : null
+  },
+  "000000000000/LabStaff" : {
+    "userId" : "AIDAJPTKRDHGAU1U0XDB",
+    "userName" : "LabStaff",
+    "path" : "/",
+    "arn" : "arn:aws:iam::000000000000:user/LabStaff",
+    "createDate" : "2026-12-23T09:36:22.888435157Z",
+    "passwordLastUsed" : null,
+    "tags" : { },
+    "groupNames" : [ "HospitalStaff" ],
+    "attachedPolicyArns" : [ ],
+    "inlinePolicies" : { },
+    "permissionsBoundaryArn" : null
+  }
+}

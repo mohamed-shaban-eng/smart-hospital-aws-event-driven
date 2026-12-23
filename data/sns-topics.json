@@ -1,0 +1,15 @@
+{
+  "000000000000/topic::us-east-1::arn:aws:sns:us-east-1:000000000000:emergency-alerts" : {
+    "Name" : "emergency-alerts",
+    "TopicArn" : "arn:aws:sns:us-east-1:000000000000:emergency-alerts",
+    "Attributes" : {
+      "Policy" : "",
+      "TopicArn" : "arn:aws:sns:us-east-1:000000000000:emergency-alerts",
+      "EffectiveDeliveryPolicy" : "",
+      "DisplayName" : "",
+      "DeliveryPolicy" : ""
+    },
+    "Tags" : { },
+    "CreatedAt" : "2026-12-23T09:37:30.069238830Z"
+  }
+}

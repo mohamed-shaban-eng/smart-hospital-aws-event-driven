@@ -1,0 +1,22 @@
+{
+  "000000000000/us-east-1::vpc-fb39587624bc3ffaa" : {
+    "vpcId" : "vpc-fb39587624bc3ffaa",
+    "cidrBlock" : "172.31.0.0/16",
+    "state" : "available",
+    "dhcpOptionsId" : "dopt-default",
+    "instanceTenancy" : "default",
+    "ownerId" : "000000000000",
+    "region" : "us-east-1",
+    "cidrBlockAssociationSet" : [ {
+      "associationId" : "vpc-cidr-assoc-5e36d20c069b39478",
+      "cidrBlock" : "172.31.0.0/16",
+      "cidrBlockState" : "associated"
+    } ],
+    "ipv6CidrBlockAssociationSet" : [ ],
+    "enableDnsSupport" : true,
+    "enableDnsHostnames" : false,
+    "enableNetworkAddressUsageMetrics" : false,
+    "tags" : [ ],
+    "default" : true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "000000000000/us-east-1::sgr-a61a892996731cf29" : {
+    "securityGroupRuleId" : "sgr-a61a892996731cf29",
+    "groupId" : "sg-61ea97da557c3e318",
+    "groupOwnerId" : "000000000000",
+    "ipProtocol" : "-1",
+    "fromPort" : null,
+    "toPort" : null,
+    "cidrIpv4" : "0.0.0.0/0",
+    "cidrIpv6" : null,
+    "prefixListId" : null,
+    "referencedGroupInfo" : null,
+    "description" : null,
+    "tags" : [ ],
+    "egress" : true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "000000000000/hospital-records/case1.txt" : {
+    "bucketName" : "hospital-records",
+    "key" : "case1.txt",
+    "metadata" : { },
+    "contentType" : "text/plain",
+    "contentEncoding" : null,
+    "contentDisposition" : null,
+    "cacheControl" : null,
+    "serverSideEncryption" : "AES256",
+    "sseKmsKeyId" : null,
+    "sseCustomerAlgorithm" : null,
+    "sseCustomerKeyMd5" : null,
+    "size" : 80,
+    "lastModified" : "2026-12-23T09:37:41.988Z",
+    "storageClass" : "STANDARD",
+    "restoreCompletionAt" : null,
+    "restoreExpiryAt" : null,
+    "checksum" : {
+      "checksumCRC32" : null,
+      "checksumCRC32C" : null,
+      "checksumCRC64NVME" : "0fHngyU18Zw=",
+      "checksumSHA1" : null,
+      "checksumSHA256" : null,
+      "checksumType" : "FULL_OBJECT"
+    },
+    "parts" : [ ],
+    "versionId" : null,
+    "deleteMarker" : false,
+    "tags" : { },
+    "objectLockMode" : null,
+    "retainUntilDate" : null,
+    "legalHoldStatus" : null,
+    "acl" : null,
+    "ownerAccountId" : "000000000000",
+    "eventSequencer" : "0000066349D7A5C534",
+    "latest" : true,
+    "etag" : "\"8c25c3cdc17a051a051ce5fd6becc868\""
+  }
+}

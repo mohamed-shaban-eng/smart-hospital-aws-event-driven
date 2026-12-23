@@ -1,0 +1,1731 @@
+{
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413701::d57da3d6-8302-421b-a6fb-bb4e7a457611" : {
+    "eventId" : "d57da3d6-8302-421b-a6fb-bb4e7a457611",
+    "timestamp" : 1798018413701,
+    "message" : "--> GET /api/clouds/aws/services/events/resources \u001B[32m200\u001B[0m 2s",
+    "ingestionTime" : 1798018413702,
+    "sequence" : 80
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413696::16efe7fe-c66a-4aad-b5d6-a010c9978c28" : {
+    "eventId" : "16efe7fe-c66a-4aad-b5d6-a010c9978c28",
+    "timestamp" : 1798018413696,
+    "message" : "--> GET /api/clouds/aws/services/streams/resources \u001B[32m200\u001B[0m 3s",
+    "ingestionTime" : 1798018413699,
+    "sequence" : 79
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406396::0107b8ca-e1fd-4716-bc08-b72676077201" : {
+    "eventId" : "0107b8ca-e1fd-4716-bc08-b72676077201",
+    "timestamp" : 1798018406396,
+    "message" : "<-- GET /assets/cloudProxyClient-QmRvveNl.js",
+    "ingestionTime" : 1798018406397,
+    "sequence" : 18
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018454697::bc7b7dc1-aba2-46db-b3d3-14b2224b1e06" : {
+    "eventId" : "bc7b7dc1-aba2-46db-b3d3-14b2224b1e06",
+    "timestamp" : 1798018454697,
+    "message" : "<-- GET /api/clouds/aws/services/storage/schema",
+    "ingestionTime" : 1798018454698,
+    "sequence" : 122
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018763431::99505229-b893-4ad6-a223-48b3765e5e0c" : {
+    "eventId" : "99505229-b893-4ad6-a223-48b3765e5e0c",
+    "timestamp" : 1798018763431,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 12ms",
+    "ingestionTime" : 1798018763443,
+    "sequence" : 213
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406396::802db7ca-ae2c-41e4-ac3a-8d448c7af624" : {
+    "eventId" : "802db7ca-ae2c-41e4-ac3a-8d448c7af624",
+    "timestamp" : 1798018406396,
+    "message" : "--> GET /assets/react-vendor-0vHIRx37.js \u001B[32m200\u001B[0m 4ms",
+    "ingestionTime" : 1798018406396,
+    "sequence" : 17
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018707087::fe2c9de7-ad25-4490-889e-3b8c9b9ad562" : {
+    "eventId" : "fe2c9de7-ad25-4490-889e-3b8c9b9ad562",
+    "timestamp" : 1798018707087,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources/hospital-records/objects?prefix= \u001B[32m200\u001B[0m 400ms",
+    "ingestionTime" : 1798018707087,
+    "sequence" : 168
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018768605::9a771d5e-bdc9-4286-8dc7-97a487ac258e" : {
+    "eventId" : "9a771d5e-bdc9-4286-8dc7-97a487ac258e",
+    "timestamp" : 1798018768605,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 5ms",
+    "ingestionTime" : 1798018768605,
+    "sequence" : 215
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406397::5fa6f75a-fdac-460c-abfb-ad48f34b488c" : {
+    "eventId" : "5fa6f75a-fdac-460c-abfb-ad48f34b488c",
+    "timestamp" : 1798018406397,
+    "message" : "--> GET /assets/cloudProxyClient-QmRvveNl.js \u001B[32m200\u001B[0m 9ms",
+    "ingestionTime" : 1798018406397,
+    "sequence" : 19
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837462::82921b10-031e-4997-81d9-c1bf77391aea" : {
+    "eventId" : "82921b10-031e-4997-81d9-c1bf77391aea",
+    "timestamp" : 1798018837462,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources?search= \u001B[32m200\u001B[0m 248ms",
+    "ingestionTime" : 1798018837462,
+    "sequence" : 246
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018414947::0d0dd34f-e8dd-4299-813f-bab55919af10" : {
+    "eventId" : "0d0dd34f-e8dd-4299-813f-bab55919af10",
+    "timestamp" : 1798018414947,
+    "message" : "--> GET /api/clouds/aws/services/cognito/resources \u001B[32m200\u001B[0m 1s",
+    "ingestionTime" : 1798018414947,
+    "sequence" : 100
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018415028::2780d70f-eeef-45fa-a213-447d3672e532" : {
+    "eventId" : "2780d70f-eeef-45fa-a213-447d3672e532",
+    "timestamp" : 1798018415028,
+    "message" : "--> GET /api/clouds/aws/services/xray/resources \u001B[32m200\u001B[0m 358ms",
+    "ingestionTime" : 1798018415029,
+    "sequence" : 108
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018755117::73f29441-b32a-4b73-a576-b98d0002a50b" : {
+    "eventId" : "73f29441-b32a-4b73-a576-b98d0002a50b",
+    "timestamp" : 1798018755117,
+    "message" : "--> GET /api/clouds/aws/services/sns/resources/arn%3Aaws%3Asns%3Aus-east-1%3A000000000000%3Aemergency-alerts \u001B[32m200\u001B[0m 38ms",
+    "ingestionTime" : 1798018755118,
+    "sequence" : 209
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410038::ea43aa77-4c1d-42e0-9619-a03ca9b07e6a" : {
+    "eventId" : "ea43aa77-4c1d-42e0-9619-a03ca9b07e6a",
+    "timestamp" : 1798018410038,
+    "message" : "<-- GET /api/clouds/aws/services/apigateway/resources",
+    "ingestionTime" : 1798018410038,
+    "sequence" : 62
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018699740::302fe25e-7118-407e-8b38-ade28c52cce7" : {
+    "eventId" : "302fe25e-7118-407e-8b38-ade28c52cce7",
+    "timestamp" : 1798018699740,
+    "message" : "<-- GET /api/clouds/aws/services/storage/schema",
+    "ingestionTime" : 1798018699740,
+    "sequence" : 133
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018773785::173a92c2-3aa1-443d-9006-568803c76c0c" : {
+    "eventId" : "173a92c2-3aa1-443d-9006-568803c76c0c",
+    "timestamp" : 1798018773785,
+    "message" : "<-- GET /api/clouds/aws/services/storage/schema",
+    "ingestionTime" : 1798018773785,
+    "sequence" : 219
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018416091::7217592e-a584-47ad-9b37-d80f85d78381" : {
+    "eventId" : "7217592e-a584-47ad-9b37-d80f85d78381",
+    "timestamp" : 1798018416091,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources?search=",
+    "ingestionTime" : 1798018416091,
+    "sequence" : 116
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701766::1a823de7-38eb-46b5-b748-19db68b36b8b" : {
+    "eventId" : "1a823de7-38eb-46b5-b748-19db68b36b8b",
+    "timestamp" : 1798018701766,
+    "message" : "--> GET /assets/index-9YlFerFI.css \u001B[32m200\u001B[0m 135ms",
+    "ingestionTime" : 1798018701766,
+    "sequence" : 150
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406395::b6171408-013a-466a-bb50-008c79fe9b38" : {
+    "eventId" : "b6171408-013a-466a-bb50-008c79fe9b38",
+    "timestamp" : 1798018406395,
+    "message" : "--> GET /assets/index-9YlFerFI.css \u001B[32m200\u001B[0m 8ms",
+    "ingestionTime" : 1798018406395,
+    "sequence" : 14
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413682::cc19096e-00da-443b-aeaf-ee0323956af1" : {
+    "eventId" : "cc19096e-00da-443b-aeaf-ee0323956af1",
+    "timestamp" : 1798018413682,
+    "message" : "<-- GET /api/clouds/aws/services/iac/resources",
+    "ingestionTime" : 1798018413688,
+    "sequence" : 77
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413762::816128a8-a26e-4b07-a7bc-bd1f1b590821" : {
+    "eventId" : "816128a8-a26e-4b07-a7bc-bd1f1b590821",
+    "timestamp" : 1798018413762,
+    "message" : "<-- GET /api/clouds/aws/services/secrets/resources",
+    "ingestionTime" : 1798018413763,
+    "sequence" : 89
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406390::580aa7f1-bec7-4856-89dc-baae2390eb30" : {
+    "eventId" : "580aa7f1-bec7-4856-89dc-baae2390eb30",
+    "timestamp" : 1798018406390,
+    "message" : "--> GET /assets/index-B4YrCcB_.js \u001B[32m200\u001B[0m 4ms",
+    "ingestionTime" : 1798018406390,
+    "sequence" : 7
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410035::ee381230-46e6-49f0-a543-b5015b565426" : {
+    "eventId" : "ee381230-46e6-49f0-a543-b5015b565426",
+    "timestamp" : 1798018410035,
+    "message" : "<-- GET /api/clouds/aws/services/loadbalancing/resources",
+    "ingestionTime" : 1798018410037,
+    "sequence" : 56
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701766::4ef60968-be52-4ef7-b0ac-b57427a5a035" : {
+    "eventId" : "4ef60968-be52-4ef7-b0ac-b57427a5a035",
+    "timestamp" : 1798018701766,
+    "message" : "--> GET /assets/ui-vendor-5Ac1Yglj.js \u001B[32m200\u001B[0m 22ms",
+    "ingestionTime" : 1798018701766,
+    "sequence" : 153
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018407594::9a68c165-bce2-405e-9225-70822cee129c" : {
+    "eventId" : "9a68c165-bce2-405e-9225-70822cee129c",
+    "timestamp" : 1798018407594,
+    "message" : "<-- GET /api/clouds/aws/services/registry/resources",
+    "ingestionTime" : 1798018407594,
+    "sequence" : 29
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018784075::677f4e06-16ba-46e4-b581-f8f7a3d93367" : {
+    "eventId" : "677f4e06-16ba-46e4-b581-f8f7a3d93367",
+    "timestamp" : 1798018784075,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018784075,
+    "sequence" : 230
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408672::2b2c67a7-30ac-4b63-87ca-154ca72d8912" : {
+    "eventId" : "2b2c67a7-30ac-4b63-87ca-154ca72d8912",
+    "timestamp" : 1798018408672,
+    "message" : "--> GET /api/clouds/aws/services/k8s/resources \u001B[32m200\u001B[0m 606ms",
+    "ingestionTime" : 1798018408672,
+    "sequence" : 32
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018699738::22555f58-874f-493a-bb3f-9b6cf7d73580" : {
+    "eventId" : "22555f58-874f-493a-bb3f-9b6cf7d73580",
+    "timestamp" : 1798018699738,
+    "message" : "--> GET /api/clouds \u001B[32m200\u001B[0m 329ms",
+    "ingestionTime" : 1798018699739,
+    "sequence" : 129
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018788172::adba3512-9d8b-4292-b16b-f189325bf561" : {
+    "eventId" : "adba3512-9d8b-4292-b16b-f189325bf561",
+    "timestamp" : 1798018788172,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 11ms",
+    "ingestionTime" : 1798018788172,
+    "sequence" : 233
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018773781::ca19a833-34b7-4c17-8282-81981a34d2b0" : {
+    "eventId" : "ca19a833-34b7-4c17-8282-81981a34d2b0",
+    "timestamp" : 1798018773781,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources/arn%3Aaws%3Asns%3Aus-east-1%3A000000000000%3Aemergency-alerts/objects?prefix= \u001B[31m502\u001B[0m 102ms",
+    "ingestionTime" : 1798018773782,
+    "sequence" : 217
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406391::27c7b67a-e3b5-43e9-97cb-8f7a95de8c3f" : {
+    "eventId" : "27c7b67a-e3b5-43e9-97cb-8f7a95de8c3f",
+    "timestamp" : 1798018406391,
+    "message" : "--> GET /assets/rolldown-runtime-WkwZ5CU-.js \u001B[32m200\u001B[0m 3ms",
+    "ingestionTime" : 1798018406391,
+    "sequence" : 9
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408677::65d1952e-f3e8-4729-9256-ddccdd3c4303" : {
+    "eventId" : "65d1952e-f3e8-4729-9256-ddccdd3c4303",
+    "timestamp" : 1798018408677,
+    "message" : "--> GET /api/clouds/aws/services/database/resources \u001B[32m200\u001B[0m 207ms",
+    "ingestionTime" : 1798018408677,
+    "sequence" : 43
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410037::ad9b23e0-b8b1-4ee6-bf80-7f125db10350" : {
+    "eventId" : "ad9b23e0-b8b1-4ee6-bf80-7f125db10350",
+    "timestamp" : 1798018410037,
+    "message" : "<-- GET /api/clouds/aws/services/dns/resources",
+    "ingestionTime" : 1798018410037,
+    "sequence" : 58
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018747850::8abb2983-5364-4327-b024-4bb5236921a9" : {
+    "eventId" : "8abb2983-5364-4327-b024-4bb5236921a9",
+    "timestamp" : 1798018747850,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 11ms",
+    "ingestionTime" : 1798018747850,
+    "sequence" : 201
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701750::9f512a9d-0d91-4337-b482-b1c585202035" : {
+    "eventId" : "9f512a9d-0d91-4337-b482-b1c585202035",
+    "timestamp" : 1798018701750,
+    "message" : "<-- GET /assets/rolldown-runtime-WkwZ5CU-.js",
+    "ingestionTime" : 1798018701750,
+    "sequence" : 142
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018708124::f5732ae7-8208-4c15-aa29-be11310c7ba7" : {
+    "eventId" : "f5732ae7-8208-4c15-aa29-be11310c7ba7",
+    "timestamp" : 1798018708124,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 44ms",
+    "ingestionTime" : 1798018708124,
+    "sequence" : 171
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701749::b282d4e9-d978-4b84-8e01-285190dc75ec" : {
+    "eventId" : "b282d4e9-d978-4b84-8e01-285190dc75ec",
+    "timestamp" : 1798018701749,
+    "message" : "<-- GET /assets/index-B4YrCcB_.js",
+    "ingestionTime" : 1798018701749,
+    "sequence" : 140
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018698688::465f2bea-b417-4092-9941-bf957a5fb587" : {
+    "eventId" : "465f2bea-b417-4092-9941-bf957a5fb587",
+    "timestamp" : 1798018698688,
+    "message" : "<-- GET /api/clouds",
+    "ingestionTime" : 1798018698701,
+    "sequence" : 128
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018414992::4d16040f-8184-4ae3-95c6-91acb5747eb1" : {
+    "eventId" : "4d16040f-8184-4ae3-95c6-91acb5747eb1",
+    "timestamp" : 1798018414992,
+    "message" : "<-- GET /api/clouds/aws/services/xray/resources",
+    "ingestionTime" : 1798018414997,
+    "sequence" : 104
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408675::11fda27f-1250-4d8e-9a02-0f31fd9c680f" : {
+    "eventId" : "11fda27f-1250-4d8e-9a02-0f31fd9c680f",
+    "timestamp" : 1798018408675,
+    "message" : "<-- GET /api/clouds/aws/services/filestorage/resources",
+    "ingestionTime" : 1798018408675,
+    "sequence" : 36
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018416087::c2a4c135-34ed-4ceb-9347-6e2bb9e7af3b" : {
+    "eventId" : "c2a4c135-34ed-4ceb-9347-6e2bb9e7af3b",
+    "timestamp" : 1798018416087,
+    "message" : "<-- GET /api/clouds",
+    "ingestionTime" : 1798018416087,
+    "sequence" : 111
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018754090::00016365-139c-41f6-a2e1-4ca1a2c92c05" : {
+    "eventId" : "00016365-139c-41f6-a2e1-4ca1a2c92c05",
+    "timestamp" : 1798018754090,
+    "message" : "<-- GET /api/clouds/aws/services/sns/resources?search=",
+    "ingestionTime" : 1798018754090,
+    "sequence" : 206
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413765::9b1bb4ba-a6ba-444a-8be8-c0ccdcb5001f" : {
+    "eventId" : "9b1bb4ba-a6ba-444a-8be8-c0ccdcb5001f",
+    "timestamp" : 1798018413765,
+    "message" : "--> GET /api/clouds/aws/services/secrets/resources \u001B[32m200\u001B[0m 205ms",
+    "ingestionTime" : 1798018413765,
+    "sequence" : 90
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408676::8906efe8-1cb4-456f-bb68-fc221005fc43" : {
+    "eventId" : "8906efe8-1cb4-456f-bb68-fc221005fc43",
+    "timestamp" : 1798018408676,
+    "message" : "--> GET /api/clouds/aws/services/sagemaker/resources \u001B[32m200\u001B[0m 1s",
+    "ingestionTime" : 1798018408676,
+    "sequence" : 39
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410034::44de12e4-4137-49fa-90a3-565cc1901115" : {
+    "eventId" : "44de12e4-4137-49fa-90a3-565cc1901115",
+    "timestamp" : 1798018410034,
+    "message" : "--> GET /api/clouds/aws/services/nosql/resources \u001B[32m200\u001B[0m 157ms",
+    "ingestionTime" : 1798018410034,
+    "sequence" : 52
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410038::3f3eb164-a428-4ba6-bf06-bd00313125c4" : {
+    "eventId" : "3f3eb164-a428-4ba6-bf06-bd00313125c4",
+    "timestamp" : 1798018410038,
+    "message" : "--> GET /api/clouds/aws/services/loadbalancing/resources \u001B[32m200\u001B[0m 289ms",
+    "ingestionTime" : 1798018410038,
+    "sequence" : 64
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408678::71438d03-5ad4-4fd2-9c2e-4e48d4a94821" : {
+    "eventId" : "71438d03-5ad4-4fd2-9c2e-4e48d4a94821",
+    "timestamp" : 1798018408678,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources \u001B[32m200\u001B[0m 587ms",
+    "ingestionTime" : 1798018408678,
+    "sequence" : 45
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018454708::5cd86fc7-dbc1-45a8-a6d7-107e73e28dce" : {
+    "eventId" : "5cd86fc7-dbc1-45a8-a6d7-107e73e28dce",
+    "timestamp" : 1798018454708,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 151ms",
+    "ingestionTime" : 1798018454709,
+    "sequence" : 126
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018752995::93813831-b91a-4250-9f0d-842389c23b49" : {
+    "eventId" : "93813831-b91a-4250-9f0d-842389c23b49",
+    "timestamp" : 1798018752995,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 10ms",
+    "ingestionTime" : 1798018752995,
+    "sequence" : 203
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406390::3ccbd1cf-3965-46df-b75b-97801fef3544" : {
+    "eventId" : "3ccbd1cf-3965-46df-b75b-97801fef3544",
+    "timestamp" : 1798018406390,
+    "message" : "<-- GET /assets/index-B4YrCcB_.js",
+    "ingestionTime" : 1798018406390,
+    "sequence" : 6
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018412204::58e66eac-7f59-4135-ae3f-3a0bc5f60553" : {
+    "eventId" : "58e66eac-7f59-4135-ae3f-3a0bc5f60553",
+    "timestamp" : 1798018412204,
+    "message" : "--> GET /api/clouds/aws/services/analytics/resources \u001B[32m200\u001B[0m 2s",
+    "ingestionTime" : 1798018412204,
+    "sequence" : 72
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018728905::7d9a33e2-e552-4f1f-b433-496829b7a14f" : {
+    "eventId" : "7d9a33e2-e552-4f1f-b433-496829b7a14f",
+    "timestamp" : 1798018728905,
+    "message" : "<-- GET /api/clouds/aws/services/messaging/resources?search=",
+    "ingestionTime" : 1798018728905,
+    "sequence" : 184
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018407593::5c38b49f-54db-413f-8f5a-13ed9e8e32be" : {
+    "eventId" : "5c38b49f-54db-413f-8f5a-13ed9e8e32be",
+    "timestamp" : 1798018407593,
+    "message" : "<-- GET /api/clouds/aws/services/k8s/resources",
+    "ingestionTime" : 1798018407593,
+    "sequence" : 27
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018758216::33767ae2-c53d-4af5-a43d-b4c5002155d6" : {
+    "eventId" : "33767ae2-c53d-4af5-a43d-b4c5002155d6",
+    "timestamp" : 1798018758216,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018758216,
+    "sequence" : 210
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018416084::d0578424-ad29-4488-b980-68031bd22bc0" : {
+    "eventId" : "d0578424-ad29-4488-b980-68031bd22bc0",
+    "timestamp" : 1798018416084,
+    "message" : "--> GET /api/clouds/aws/services/cloudwatch/resources \u001B[32m200\u001B[0m 1s",
+    "ingestionTime" : 1798018416086,
+    "sequence" : 110
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018778932::d36d0528-b973-483a-80a7-53aeb20a764b" : {
+    "eventId" : "d36d0528-b973-483a-80a7-53aeb20a764b",
+    "timestamp" : 1798018778932,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 11ms",
+    "ingestionTime" : 1798018778933,
+    "sequence" : 229
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018784076::b828a518-af8f-42fa-a4a3-fb866a50cba7" : {
+    "eventId" : "b828a518-af8f-42fa-a4a3-fb866a50cba7",
+    "timestamp" : 1798018784076,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 11ms",
+    "ingestionTime" : 1798018784076,
+    "sequence" : 231
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410019::2cbdb357-f4b3-4981-83b2-477b4f14d4b8" : {
+    "eventId" : "2cbdb357-f4b3-4981-83b2-477b4f14d4b8",
+    "timestamp" : 1798018410019,
+    "message" : "--> GET /api/clouds/aws/services/search/resources \u001B[32m200\u001B[0m 368ms",
+    "ingestionTime" : 1798018410019,
+    "sequence" : 51
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018717481::f35490d6-6485-407c-b006-e10c2a5f642d" : {
+    "eventId" : "f35490d6-6485-407c-b006-e10c2a5f642d",
+    "timestamp" : 1798018717481,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 8ms",
+    "ingestionTime" : 1798018717481,
+    "sequence" : 175
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701772::e9190cff-465c-4a91-9b2e-781c54c75c08" : {
+    "eventId" : "e9190cff-465c-4a91-9b2e-781c54c75c08",
+    "timestamp" : 1798018701772,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 0ms",
+    "ingestionTime" : 1798018701772,
+    "sequence" : 159
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018773783::f6b948eb-ec02-425f-a84e-3680b1866094" : {
+    "eventId" : "f6b948eb-ec02-425f-a84e-3680b1866094",
+    "timestamp" : 1798018773783,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources?search=",
+    "ingestionTime" : 1798018773783,
+    "sequence" : 218
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413646::59ed3b6a-2079-4347-b38e-a8a09cd63f7e" : {
+    "eventId" : "59ed3b6a-2079-4347-b38e-a8a09cd63f7e",
+    "timestamp" : 1798018413646,
+    "message" : "--> GET /api/clouds/aws/services/email/resources \u001B[32m200\u001B[0m 846ms",
+    "ingestionTime" : 1798018413655,
+    "sequence" : 74
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701766::d95d156c-4e2b-44a0-8455-1de6cf8f6c49" : {
+    "eventId" : "d95d156c-4e2b-44a0-8455-1de6cf8f6c49",
+    "timestamp" : 1798018701766,
+    "message" : "--> GET /api/clouds/aws/services \u001B[32m200\u001B[0m 9ms",
+    "ingestionTime" : 1798018701766,
+    "sequence" : 155
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018768603::3c85a68b-c8c3-4d2c-b46c-3cc5d5f113f3" : {
+    "eventId" : "3c85a68b-c8c3-4d2c-b46c-3cc5d5f113f3",
+    "timestamp" : 1798018768603,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018768603,
+    "sequence" : 214
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701767::2cce992a-f1c1-4c75-9b2d-164fd80c0b88" : {
+    "eventId" : "2cce992a-f1c1-4c75-9b2d-164fd80c0b88",
+    "timestamp" : 1798018701767,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018701767,
+    "sequence" : 158
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018836389::c0d9f8b1-5bd9-431c-87fd-f55d86d316ab" : {
+    "eventId" : "c0d9f8b1-5bd9-431c-87fd-f55d86d316ab",
+    "timestamp" : 1798018836389,
+    "message" : "<-- GET /api/clouds",
+    "ingestionTime" : 1798018836398,
+    "sequence" : 234
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018700770::abaeed4b-0dfe-4e2f-85f5-7b934de69fd2" : {
+    "eventId" : "abaeed4b-0dfe-4e2f-85f5-7b934de69fd2",
+    "timestamp" : 1798018700770,
+    "message" : "--> GET /api/clouds/aws/services \u001B[32m200\u001B[0m 985ms",
+    "ingestionTime" : 1798018700770,
+    "sequence" : 137
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018416089::4e7e05f1-cbcf-4a6f-9647-1062cd707cd2" : {
+    "eventId" : "4e7e05f1-cbcf-4a6f-9647-1062cd707cd2",
+    "timestamp" : 1798018416089,
+    "message" : "--> GET /api/clouds/aws/services/storage/schema \u001B[32m200\u001B[0m 2ms",
+    "ingestionTime" : 1798018416089,
+    "sequence" : 114
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413767::b49075b9-1674-4c60-9285-b1b404280ce6" : {
+    "eventId" : "b49075b9-1674-4c60-9285-b1b404280ce6",
+    "timestamp" : 1798018413767,
+    "message" : "--> GET /api/clouds/aws/services/cicd/resources \u001B[32m200\u001B[0m 418ms",
+    "ingestionTime" : 1798018413767,
+    "sequence" : 91
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018412194::09a7dcf6-73ec-4b86-9ff1-799a485d4a39" : {
+    "eventId" : "09a7dcf6-73ec-4b86-9ff1-799a485d4a39",
+    "timestamp" : 1798018412194,
+    "message" : "--> GET /api/clouds/aws/services/sns/resources \u001B[32m200\u001B[0m 1s",
+    "ingestionTime" : 1798018412194,
+    "sequence" : 69
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413777::fd0522ce-343a-4db5-9584-75a4e68ba48a" : {
+    "eventId" : "fd0522ce-343a-4db5-9584-75a4e68ba48a",
+    "timestamp" : 1798018413777,
+    "message" : "--> GET /api/clouds/aws/services/organizations/resources \u001B[32m200\u001B[0m 505ms",
+    "ingestionTime" : 1798018413780,
+    "sequence" : 93
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018735077::26e00986-4f18-4878-bb23-43a454381d6b" : {
+    "eventId" : "26e00986-4f18-4878-bb23-43a454381d6b",
+    "timestamp" : 1798018735077,
+    "message" : "--> GET /api/clouds/aws/services/messaging/resources/ERStaffQueue/messages?maxMessages=10 \u001B[32m200\u001B[0m 88ms",
+    "ingestionTime" : 1798018735077,
+    "sequence" : 191
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018730978::d846532b-dc8c-4d28-b222-fdd47ab139a9" : {
+    "eventId" : "d846532b-dc8c-4d28-b222-fdd47ab139a9",
+    "timestamp" : 1798018730978,
+    "message" : "<-- GET /api/clouds/aws/services/messaging/resources/ERStaffQueue",
+    "ingestionTime" : 1798018730978,
+    "sequence" : 186
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018454706::a1c51c40-e257-4e15-9781-44edf0b31cb2" : {
+    "eventId" : "a1c51c40-e257-4e15-9781-44edf0b31cb2",
+    "timestamp" : 1798018454706,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources?search=",
+    "ingestionTime" : 1798018454706,
+    "sequence" : 125
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406407::d1ad1af5-aa6c-4b8a-83da-91d0cab5d45a" : {
+    "eventId" : "d1ad1af5-aa6c-4b8a-83da-91d0cab5d45a",
+    "timestamp" : 1798018406407,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018406407,
+    "sequence" : 23
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018454693::26e54729-d37d-481f-ac1c-1bbb528592c5" : {
+    "eventId" : "26e54729-d37d-481f-ac1c-1bbb528592c5",
+    "timestamp" : 1798018454693,
+    "message" : "--> GET /api/clouds \u001B[32m200\u001B[0m 31ms",
+    "ingestionTime" : 1798018454695,
+    "sequence" : 121
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018708122::b99366cf-47d9-4ea9-b3e4-f285e78bf308" : {
+    "eventId" : "b99366cf-47d9-4ea9-b3e4-f285e78bf308",
+    "timestamp" : 1798018708122,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018708122,
+    "sequence" : 170
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018702923::dd6396d5-f870-4a43-a11a-48a09eec126a" : {
+    "eventId" : "dd6396d5-f870-4a43-a11a-48a09eec126a",
+    "timestamp" : 1798018702923,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources?search= \u001B[32m200\u001B[0m 251ms",
+    "ingestionTime" : 1798018702923,
+    "sequence" : 164
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413661::942ba3e9-f936-4a2a-8cef-9ef7fd24e101" : {
+    "eventId" : "942ba3e9-f936-4a2a-8cef-9ef7fd24e101",
+    "timestamp" : 1798018413661,
+    "message" : "--> GET /api/clouds/aws/services/scheduler/resources \u001B[32m200\u001B[0m 351ms",
+    "ingestionTime" : 1798018413662,
+    "sequence" : 75
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406390::016e6fc8-b8fb-45f4-945a-336187db1508" : {
+    "eventId" : "016e6fc8-b8fb-45f4-945a-336187db1508",
+    "timestamp" : 1798018406390,
+    "message" : "--> GET / \u001B[32m200\u001B[0m 9ms",
+    "ingestionTime" : 1798018406390,
+    "sequence" : 5
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018414944::1134daf0-779c-4b42-a333-e9f9377f6649" : {
+    "eventId" : "1134daf0-779c-4b42-a333-e9f9377f6649",
+    "timestamp" : 1798018414944,
+    "message" : "--> GET /api/clouds/aws/services/configuration/resources \u001B[32m200\u001B[0m 1s",
+    "ingestionTime" : 1798018414944,
+    "sequence" : 97
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408674::2eab9cf6-498d-4857-a743-4cc2d2156368" : {
+    "eventId" : "2eab9cf6-498d-4857-a743-4cc2d2156368",
+    "timestamp" : 1798018408674,
+    "message" : "--> GET /api/clouds/aws/services/serverless/resources \u001B[32m200\u001B[0m 776ms",
+    "ingestionTime" : 1798018408674,
+    "sequence" : 34
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701765::3d2c189b-5a35-4957-89d3-e088f164121b" : {
+    "eventId" : "3d2c189b-5a35-4957-89d3-e088f164121b",
+    "timestamp" : 1798018701765,
+    "message" : "--> GET /assets/index-B4YrCcB_.js \u001B[32m200\u001B[0m 11ms",
+    "ingestionTime" : 1798018701765,
+    "sequence" : 146
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018454701::8f43f630-80be-426d-9772-ad989f4699b6" : {
+    "eventId" : "8f43f630-80be-426d-9772-ad989f4699b6",
+    "timestamp" : 1798018454701,
+    "message" : "--> GET /api/clouds/aws/services/storage/schema \u001B[32m200\u001B[0m 24ms",
+    "ingestionTime" : 1798018454701,
+    "sequence" : 123
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018774820::0d7e04d4-1f9d-4120-a1d1-93faace25571" : {
+    "eventId" : "0d7e04d4-1f9d-4120-a1d1-93faace25571",
+    "timestamp" : 1798018774820,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources/hospital-records",
+    "ingestionTime" : 1798018774820,
+    "sequence" : 225
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018778918::24ec982b-18ab-416b-84da-e6d45ef99dbd" : {
+    "eventId" : "24ec982b-18ab-416b-84da-e6d45ef99dbd",
+    "timestamp" : 1798018778918,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018778918,
+    "sequence" : 228
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018416088::9c13ea34-a82e-4346-bd95-0c168c641a85" : {
+    "eventId" : "9c13ea34-a82e-4346-bd95-0c168c641a85",
+    "timestamp" : 1798018416088,
+    "message" : "<-- GET /api/clouds/aws/services/storage/schema",
+    "ingestionTime" : 1798018416088,
+    "sequence" : 113
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018699741::aca2515d-7d10-42ec-af6f-be2cba970fbf" : {
+    "eventId" : "aca2515d-7d10-42ec-af6f-be2cba970fbf",
+    "timestamp" : 1798018699741,
+    "message" : "<-- GET /cloud-explorer/aws/storage",
+    "ingestionTime" : 1798018699741,
+    "sequence" : 136
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018728907::5edad840-b30a-4785-bfde-a2bdf04097fa" : {
+    "eventId" : "5edad840-b30a-4785-bfde-a2bdf04097fa",
+    "timestamp" : 1798018728907,
+    "message" : "--> GET /api/clouds/aws/services/messaging/resources?search= \u001B[32m200\u001B[0m 325ms",
+    "ingestionTime" : 1798018728907,
+    "sequence" : 185
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410037::3f7eff7c-c1d4-4472-addd-fb93f5a98847" : {
+    "eventId" : "3f7eff7c-c1d4-4472-addd-fb93f5a98847",
+    "timestamp" : 1798018410037,
+    "message" : "<-- GET /api/clouds/aws/services/cdn/resources",
+    "ingestionTime" : 1798018410037,
+    "sequence" : 59
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018773787::4c5a0b0f-8046-4c38-bbc5-3dae5de8dda4" : {
+    "eventId" : "4c5a0b0f-8046-4c38-bbc5-3dae5de8dda4",
+    "timestamp" : 1798018773787,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources?search= \u001B[32m200\u001B[0m 96ms",
+    "ingestionTime" : 1798018773787,
+    "sequence" : 221
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701750::4a14ad66-c355-46c7-ac9f-2541b40d329a" : {
+    "eventId" : "4a14ad66-c355-46c7-ac9f-2541b40d329a",
+    "timestamp" : 1798018701750,
+    "message" : "<-- GET /assets/query-vendor-OmKPv3RR.js",
+    "ingestionTime" : 1798018701750,
+    "sequence" : 141
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837459::1696b822-82f5-48cf-bfa8-45b1df7f573d" : {
+    "eventId" : "1696b822-82f5-48cf-bfa8-45b1df7f573d",
+    "timestamp" : 1798018837459,
+    "message" : "--> GET /api/clouds/aws/services \u001B[32m200\u001B[0m 343ms",
+    "ingestionTime" : 1798018837459,
+    "sequence" : 244
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018700770::1629ee3b-16c8-48f7-9731-d13ffcc5df86" : {
+    "eventId" : "1629ee3b-16c8-48f7-9731-d13ffcc5df86",
+    "timestamp" : 1798018700770,
+    "message" : "--> GET /cloud-explorer/aws/storage \u001B[32m200\u001B[0m 627ms",
+    "ingestionTime" : 1798018700770,
+    "sequence" : 138
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018707088::922a4cc9-5bc3-4253-9b94-ae0bad45dcaa" : {
+    "eventId" : "922a4cc9-5bc3-4253-9b94-ae0bad45dcaa",
+    "timestamp" : 1798018707088,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources/hospital-records \u001B[32m200\u001B[0m 270ms",
+    "ingestionTime" : 1798018707088,
+    "sequence" : 169
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018733032::8f3e9274-cb96-4dbd-a75d-48d2800aed14" : {
+    "eventId" : "8f3e9274-cb96-4dbd-a75d-48d2800aed14",
+    "timestamp" : 1798018733032,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 7ms",
+    "ingestionTime" : 1798018733032,
+    "sequence" : 189
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408676::a0974e22-e4c5-4160-b154-b0641eaf791a" : {
+    "eventId" : "a0974e22-e4c5-4160-b154-b0641eaf791a",
+    "timestamp" : 1798018408676,
+    "message" : "<-- GET /api/clouds/aws/services/database/resources",
+    "ingestionTime" : 1798018408676,
+    "sequence" : 37
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018728903::e16a2999-6bfb-498a-b98c-7edd578a6bde" : {
+    "eventId" : "e16a2999-6bfb-498a-b98c-7edd578a6bde",
+    "timestamp" : 1798018728903,
+    "message" : "--> GET /assets/SqsMessagingPanel-SnhKY-IR.js \u001B[32m200\u001B[0m 47ms",
+    "ingestionTime" : 1798018728904,
+    "sequence" : 183
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406388::537fe1f2-99f9-4afc-bfaf-124a90006bc5" : {
+    "eventId" : "537fe1f2-99f9-4afc-bfaf-124a90006bc5",
+    "timestamp" : 1798018406388,
+    "message" : "<-- GET /",
+    "ingestionTime" : 1798018406388,
+    "sequence" : 4
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018400603::e8156e23-b79b-4eb1-a768-18f012f3c58c" : {
+    "eventId" : "e8156e23-b79b-4eb1-a768-18f012f3c58c",
+    "timestamp" : 1798018400603,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 38ms",
+    "ingestionTime" : 1798018400603,
+    "sequence" : 3
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018774818::4e2e7029-41fe-4818-a439-c0b46e6b9a29" : {
+    "eventId" : "4e2e7029-41fe-4818-a439-c0b46e6b9a29",
+    "timestamp" : 1798018774818,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources/hospital-records/objects?prefix=",
+    "ingestionTime" : 1798018774818,
+    "sequence" : 224
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701773::49166f84-c2ab-483f-a4b8-dd6c09fc2414" : {
+    "eventId" : "49166f84-c2ab-483f-a4b8-dd6c09fc2414",
+    "timestamp" : 1798018701773,
+    "message" : "--> GET /api/clouds \u001B[32m200\u001B[0m 0ms",
+    "ingestionTime" : 1798018701773,
+    "sequence" : 161
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837447::2e2c525f-18d6-4cff-ab16-996a6708bb92" : {
+    "eventId" : "2e2c525f-18d6-4cff-ab16-996a6708bb92",
+    "timestamp" : 1798018837447,
+    "message" : "--> GET /api/clouds/aws/services/storage/schema \u001B[32m200\u001B[0m 6ms",
+    "ingestionTime" : 1798018837447,
+    "sequence" : 239
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018407592::bc53f8e1-2d91-4257-84cd-d163e5691275" : {
+    "eventId" : "bc53f8e1-2d91-4257-84cd-d163e5691275",
+    "timestamp" : 1798018407592,
+    "message" : "--> GET /api/clouds/aws/services \u001B[32m200\u001B[0m 3s",
+    "ingestionTime" : 1798018407592,
+    "sequence" : 25
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018774823::14d84391-fdae-4c37-a55c-87e245bf102a" : {
+    "eventId" : "14d84391-fdae-4c37-a55c-87e245bf102a",
+    "timestamp" : 1798018774823,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources/hospital-records/objects?prefix= \u001B[32m200\u001B[0m 21ms",
+    "ingestionTime" : 1798018774823,
+    "sequence" : 226
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837427::ae064ec5-955a-4077-b00a-1b73d95b8441" : {
+    "eventId" : "ae064ec5-955a-4077-b00a-1b73d95b8441",
+    "timestamp" : 1798018837427,
+    "message" : "--> GET /api/clouds \u001B[32m200\u001B[0m 18ms",
+    "ingestionTime" : 1798018837428,
+    "sequence" : 235
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413680::77333974-9923-4d46-bb01-bcf3210aff43" : {
+    "eventId" : "77333974-9923-4d46-bb01-bcf3210aff43",
+    "timestamp" : 1798018413680,
+    "message" : "<-- GET /api/clouds/aws/services/workflows/resources",
+    "ingestionTime" : 1798018413680,
+    "sequence" : 76
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018743759::b66be705-dbac-48a5-8be9-3e883fb9ea94" : {
+    "eventId" : "b66be705-dbac-48a5-8be9-3e883fb9ea94",
+    "timestamp" : 1798018743759,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 7ms",
+    "ingestionTime" : 1798018743759,
+    "sequence" : 199
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701766::9acb1eb6-4a36-40a7-b900-a57b9b95e92c" : {
+    "eventId" : "9acb1eb6-4a36-40a7-b900-a57b9b95e92c",
+    "timestamp" : 1798018701766,
+    "message" : "<-- GET /api/clouds/aws/services",
+    "ingestionTime" : 1798018701766,
+    "sequence" : 154
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018735075::e4434b52-7ced-460a-880c-4c69ea204dd5" : {
+    "eventId" : "e4434b52-7ced-460a-880c-4c69ea204dd5",
+    "timestamp" : 1798018735075,
+    "message" : "<-- GET /api/clouds/aws/services/messaging/resources/ERStaffQueue/messages?maxMessages=10",
+    "ingestionTime" : 1798018735076,
+    "sequence" : 190
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018706058::11de994d-baaf-49c1-8abd-5111e42c5b29" : {
+    "eventId" : "11de994d-baaf-49c1-8abd-5111e42c5b29",
+    "timestamp" : 1798018706058,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources/hospital-records",
+    "ingestionTime" : 1798018706058,
+    "sequence" : 167
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413693::849105a8-0e03-43a8-9dac-7a609f12be3c" : {
+    "eventId" : "849105a8-0e03-43a8-9dac-7a609f12be3c",
+    "timestamp" : 1798018413693,
+    "message" : "--> GET /api/clouds/aws/services/eventsv2/resources \u001B[32m200\u001B[0m 2s",
+    "ingestionTime" : 1798018413695,
+    "sequence" : 78
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018702921::1a98e457-0b9d-4dc3-a1e2-7ad742180237" : {
+    "eventId" : "1a98e457-0b9d-4dc3-a1e2-7ad742180237",
+    "timestamp" : 1798018702921,
+    "message" : "<-- GET /assets/floci-black-BZXfF1vs.svg",
+    "ingestionTime" : 1798018702922,
+    "sequence" : 163
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018412204::d0319d1c-8c4f-4476-a94d-964b759dd5ba" : {
+    "eventId" : "d0319d1c-8c4f-4476-a94d-964b759dd5ba",
+    "timestamp" : 1798018412204,
+    "message" : "<-- GET /api/clouds/aws/services/email/resources",
+    "ingestionTime" : 1798018412204,
+    "sequence" : 71
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018722634::dbf0c411-567a-4ac7-810c-4971287f386f" : {
+    "eventId" : "dbf0c411-567a-4ac7-810c-4971287f386f",
+    "timestamp" : 1798018722634,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018722636,
+    "sequence" : 176
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410038::196d8bbf-1672-4fdc-9811-58f382fd7199" : {
+    "eventId" : "196d8bbf-1672-4fdc-9811-58f382fd7199",
+    "timestamp" : 1798018410038,
+    "message" : "<-- GET /api/clouds/aws/services/sns/resources",
+    "ingestionTime" : 1798018410038,
+    "sequence" : 63
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018454712::fbe148f9-7a9a-485a-9680-9b79ed8480cf" : {
+    "eventId" : "fbe148f9-7a9a-485a-9680-9b79ed8480cf",
+    "timestamp" : 1798018454712,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources?search= \u001B[32m200\u001B[0m 198ms",
+    "ingestionTime" : 1798018454713,
+    "sequence" : 127
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018412203::811695ff-6720-4a9c-98d4-f0d2c182281e" : {
+    "eventId" : "811695ff-6720-4a9c-98d4-f0d2c182281e",
+    "timestamp" : 1798018412203,
+    "message" : "<-- GET /api/clouds/aws/services/eventsv2/resources",
+    "ingestionTime" : 1798018412203,
+    "sequence" : 70
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018414946::1514a87b-c69a-45bf-a8f7-4d9930a2281e" : {
+    "eventId" : "1514a87b-c69a-45bf-a8f7-4d9930a2281e",
+    "timestamp" : 1798018414946,
+    "message" : "<-- GET /api/clouds/aws/services/logs/resources",
+    "ingestionTime" : 1798018414946,
+    "sequence" : 99
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018773789::f55caa19-f2af-4638-b3ba-6105586cb693" : {
+    "eventId" : "f55caa19-f2af-4638-b3ba-6105586cb693",
+    "timestamp" : 1798018773789,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 7ms",
+    "ingestionTime" : 1798018773789,
+    "sequence" : 223
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406392::88e19027-5da8-4819-ae79-b96d0b06a496" : {
+    "eventId" : "88e19027-5da8-4819-ae79-b96d0b06a496",
+    "timestamp" : 1798018406392,
+    "message" : "<-- GET /assets/index-9YlFerFI.css",
+    "ingestionTime" : 1798018406392,
+    "sequence" : 12
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018722643::44ec28b9-355e-40ce-8342-c2f0378ff9ba" : {
+    "eventId" : "44ec28b9-355e-40ce-8342-c2f0378ff9ba",
+    "timestamp" : 1798018722643,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 77ms",
+    "ingestionTime" : 1798018722643,
+    "sequence" : 177
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018400542::321e7efe-730c-4127-ad82-6f509d4afd5f" : {
+    "eventId" : "321e7efe-730c-4127-ad82-6f509d4afd5f",
+    "timestamp" : 1798018400542,
+    "message" : "Started development server: http://localhost:4500",
+    "ingestionTime" : 1798018400543,
+    "sequence" : 1
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018412175::1fe0649b-cff9-404f-aba5-3de424f1b55a" : {
+    "eventId" : "1fe0649b-cff9-404f-aba5-3de424f1b55a",
+    "timestamp" : 1798018412175,
+    "message" : "--> GET /api/clouds/aws/services/dns/resources \u001B[32m200\u001B[0m 998ms",
+    "ingestionTime" : 1798018412175,
+    "sequence" : 67
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018454704::93cb3726-d5f8-4bba-9ece-f800495ac763" : {
+    "eventId" : "93cb3726-d5f8-4bba-9ece-f800495ac763",
+    "timestamp" : 1798018454704,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018454704,
+    "sequence" : 124
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406391::15d094d9-efcd-4740-b437-0032283c7410" : {
+    "eventId" : "15d094d9-efcd-4740-b437-0032283c7410",
+    "timestamp" : 1798018406391,
+    "message" : "<-- GET /assets/rolldown-runtime-WkwZ5CU-.js",
+    "ingestionTime" : 1798018406391,
+    "sequence" : 8
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837435::5703e73f-a4c7-41b3-926d-5bbedd7d3aa4" : {
+    "eventId" : "5703e73f-a4c7-41b3-926d-5bbedd7d3aa4",
+    "timestamp" : 1798018837435,
+    "message" : "<-- GET /api/clouds/aws/services",
+    "ingestionTime" : 1798018837436,
+    "sequence" : 236
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413774::ddd33a66-5729-4d6c-882e-154c901e9d24" : {
+    "eventId" : "ddd33a66-5729-4d6c-882e-154c901e9d24",
+    "timestamp" : 1798018413774,
+    "message" : "<-- GET /api/clouds/aws/services/kms/resources",
+    "ingestionTime" : 1798018413776,
+    "sequence" : 92
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837450::ac2de797-1338-48d8-961e-3a5e3b866b86" : {
+    "eventId" : "ac2de797-1338-48d8-961e-3a5e3b866b86",
+    "timestamp" : 1798018837450,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources?search=",
+    "ingestionTime" : 1798018837451,
+    "sequence" : 240
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413712::f83c2c1e-cf4b-48a3-afc2-2409654f889c" : {
+    "eventId" : "f83c2c1e-cf4b-48a3-afc2-2409654f889c",
+    "timestamp" : 1798018413712,
+    "message" : "--> GET /api/clouds/aws/services/apigateway/resources \u001B[32m200\u001B[0m 3s",
+    "ingestionTime" : 1798018413713,
+    "sequence" : 82
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837454::5324b2de-af07-4e87-9fa7-c2bf2bc3eaed" : {
+    "eventId" : "5324b2de-af07-4e87-9fa7-c2bf2bc3eaed",
+    "timestamp" : 1798018837454,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 116ms",
+    "ingestionTime" : 1798018837455,
+    "sequence" : 242
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018772731::b3f11346-e325-4351-be5f-d8a6f771297c" : {
+    "eventId" : "b3f11346-e325-4351-be5f-d8a6f771297c",
+    "timestamp" : 1798018772731,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources/arn%3Aaws%3Asns%3Aus-east-1%3A000000000000%3Aemergency-alerts/objects?prefix=",
+    "ingestionTime" : 1798018772731,
+    "sequence" : 216
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410038::abb664df-5ac3-43eb-91b8-41ba8443ca9d" : {
+    "eventId" : "abb664df-5ac3-43eb-91b8-41ba8443ca9d",
+    "timestamp" : 1798018410038,
+    "message" : "--> GET /api/clouds/aws/services/messaging/resources \u001B[32m200\u001B[0m 159ms",
+    "ingestionTime" : 1798018410038,
+    "sequence" : 61
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018699739::c58487c2-abde-4012-85b7-e55ca0a77dad" : {
+    "eventId" : "c58487c2-abde-4012-85b7-e55ca0a77dad",
+    "timestamp" : 1798018699739,
+    "message" : "<-- GET /api/clouds/aws/services",
+    "ingestionTime" : 1798018699739,
+    "sequence" : 131
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701766::7e5470e1-5f69-4c9f-8322-90bc97975619" : {
+    "eventId" : "7e5470e1-5f69-4c9f-8322-90bc97975619",
+    "timestamp" : 1798018701766,
+    "message" : "<-- GET /assets/ui-vendor-5Ac1Yglj.js",
+    "ingestionTime" : 1798018701766,
+    "sequence" : 152
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408678::fa627970-a6fb-4af4-af9c-58278de3da23" : {
+    "eventId" : "fa627970-a6fb-4af4-af9c-58278de3da23",
+    "timestamp" : 1798018408678,
+    "message" : "<-- GET /api/clouds/aws/services/datacatalog/resources",
+    "ingestionTime" : 1798018408678,
+    "sequence" : 46
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018407593::3f2f7ded-e3e2-4769-a020-e7f4f827a9da" : {
+    "eventId" : "3f2f7ded-e3e2-4769-a020-e7f4f827a9da",
+    "timestamp" : 1798018407593,
+    "message" : "<-- GET /api/clouds/aws/services/serverless/resources",
+    "ingestionTime" : 1798018407593,
+    "sequence" : 28
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413796::6244b665-8ece-4a7f-b400-50ccbbd5d113" : {
+    "eventId" : "6244b665-8ece-4a7f-b400-50ccbbd5d113",
+    "timestamp" : 1798018413796,
+    "message" : "<-- GET /api/clouds/aws/services/paymentcryptography/resources",
+    "ingestionTime" : 1798018413800,
+    "sequence" : 95
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410038::ca31b5e4-6cd7-468d-95c6-378b7a662af4" : {
+    "eventId" : "ca31b5e4-6cd7-468d-95c6-378b7a662af4",
+    "timestamp" : 1798018410038,
+    "message" : "--> GET /api/clouds/aws/services/networking/resources \u001B[32m200\u001B[0m 239ms",
+    "ingestionTime" : 1798018410038,
+    "sequence" : 60
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018699739::2ffec020-059d-42db-a643-487199bd5b08" : {
+    "eventId" : "2ffec020-059d-42db-a643-487199bd5b08",
+    "timestamp" : 1798018699739,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018699739,
+    "sequence" : 130
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406404::6b573dc9-7961-46a1-b43c-5bb54a0284ca" : {
+    "eventId" : "6b573dc9-7961-46a1-b43c-5bb54a0284ca",
+    "timestamp" : 1798018406404,
+    "message" : "--> GET /api/clouds \u001B[32m200\u001B[0m 2ms",
+    "ingestionTime" : 1798018406405,
+    "sequence" : 22
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413736::c1e2923e-3b31-4580-96a9-6487859be2d4" : {
+    "eventId" : "c1e2923e-3b31-4580-96a9-6487859be2d4",
+    "timestamp" : 1798018413736,
+    "message" : "<-- GET /api/clouds/aws/services/identity/resources",
+    "ingestionTime" : 1798018413738,
+    "sequence" : 86
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018415001::49df7b40-d050-4f4c-a071-5ebf6b93e8c4" : {
+    "eventId" : "49df7b40-d050-4f4c-a071-5ebf6b93e8c4",
+    "timestamp" : 1798018415001,
+    "message" : "--> GET /api/clouds/aws/services/parameters/resources \u001B[32m200\u001B[0m 765ms",
+    "ingestionTime" : 1798018415008,
+    "sequence" : 105
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018415036::7da57b8b-6ec4-4110-b639-b6230fb1522d" : {
+    "eventId" : "7da57b8b-6ec4-4110-b639-b6230fb1522d",
+    "timestamp" : 1798018415036,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 30ms",
+    "ingestionTime" : 1798018415038,
+    "sequence" : 109
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701751::38241340-1219-46a8-9cd0-cc7ffedcb14d" : {
+    "eventId" : "38241340-1219-46a8-9cd0-cc7ffedcb14d",
+    "timestamp" : 1798018701751,
+    "message" : "<-- GET /assets/react-vendor-0vHIRx37.js",
+    "ingestionTime" : 1798018701751,
+    "sequence" : 143
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018412205::fb1f6545-e428-4f43-b1fc-deba67d57417" : {
+    "eventId" : "fb1f6545-e428-4f43-b1fc-deba67d57417",
+    "timestamp" : 1798018412205,
+    "message" : "<-- GET /api/clouds/aws/services/scheduler/resources",
+    "ingestionTime" : 1798018412205,
+    "sequence" : 73
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018416087::55e9e385-4987-44ce-8e1a-5328d962182d" : {
+    "eventId" : "55e9e385-4987-44ce-8e1a-5328d962182d",
+    "timestamp" : 1798018416087,
+    "message" : "--> GET /api/clouds \u001B[32m200\u001B[0m 4ms",
+    "ingestionTime" : 1798018416087,
+    "sequence" : 112
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406407::4ace0746-3012-46d3-8350-fd4d258028dd" : {
+    "eventId" : "4ace0746-3012-46d3-8350-fd4d258028dd",
+    "timestamp" : 1798018406407,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 1ms",
+    "ingestionTime" : 1798018406407,
+    "sequence" : 24
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018755117::5d8b53d4-78c9-49ae-8718-a7f33f29321d" : {
+    "eventId" : "5d8b53d4-78c9-49ae-8718-a7f33f29321d",
+    "timestamp" : 1798018755117,
+    "message" : "<-- GET /api/clouds/aws/services/sns/resources/arn%3Aaws%3Asns%3Aus-east-1%3A000000000000%3Aemergency-alerts",
+    "ingestionTime" : 1798018755117,
+    "sequence" : 208
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018735093::545f4715-3814-4542-bb96-bc97746a1b7c" : {
+    "eventId" : "545f4715-3814-4542-bb96-bc97746a1b7c",
+    "timestamp" : 1798018735093,
+    "message" : "--> GET /api/clouds/aws/services/messaging/resources?search= \u001B[32m200\u001B[0m 64ms",
+    "ingestionTime" : 1798018735093,
+    "sequence" : 195
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837457::61cc2265-3f58-4aea-86f9-139f8ae6878f" : {
+    "eventId" : "61cc2265-3f58-4aea-86f9-139f8ae6878f",
+    "timestamp" : 1798018837457,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources/hospital-records/objects?prefix=",
+    "ingestionTime" : 1798018837457,
+    "sequence" : 243
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413744::7cbb6dcb-f325-4962-b33e-61bc7057419c" : {
+    "eventId" : "7cbb6dcb-f325-4962-b33e-61bc7057419c",
+    "timestamp" : 1798018413744,
+    "message" : "--> GET /api/clouds/aws/services/iac/resources \u001B[32m200\u001B[0m 494ms",
+    "ingestionTime" : 1798018413745,
+    "sequence" : 87
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018727857::12dd7b75-e43b-450c-9625-8fe811ea159f" : {
+    "eventId" : "12dd7b75-e43b-450c-9625-8fe811ea159f",
+    "timestamp" : 1798018727857,
+    "message" : "<-- GET /assets/SqsMessagingPanel-SnhKY-IR.js",
+    "ingestionTime" : 1798018727859,
+    "sequence" : 182
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018752992::512db50a-a30e-4ef3-8a23-603b399f0f0f" : {
+    "eventId" : "512db50a-a30e-4ef3-8a23-603b399f0f0f",
+    "timestamp" : 1798018752992,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018752993,
+    "sequence" : 202
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837464::6b15f126-f572-4773-b389-8c6dcec6163d" : {
+    "eventId" : "6b15f126-f572-4773-b389-8c6dcec6163d",
+    "timestamp" : 1798018837464,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources/hospital-records \u001B[32m200\u001B[0m 218ms",
+    "ingestionTime" : 1798018837465,
+    "sequence" : 247
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018727842::55b54c83-4155-42e6-add3-8e30c91a8f56" : {
+    "eventId" : "55b54c83-4155-42e6-add3-8e30c91a8f56",
+    "timestamp" : 1798018727842,
+    "message" : "<-- GET /api/clouds/aws/services/messaging/schema",
+    "ingestionTime" : 1798018727843,
+    "sequence" : 180
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018727846::28bd1e23-6fcc-48e7-bf27-4d2f27446ae1" : {
+    "eventId" : "28bd1e23-6fcc-48e7-bf27-4d2f27446ae1",
+    "timestamp" : 1798018727846,
+    "message" : "--> GET /api/clouds/aws/services/messaging/schema \u001B[32m200\u001B[0m 39ms",
+    "ingestionTime" : 1798018727846,
+    "sequence" : 181
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018717479::0ad4f44b-d867-45a2-bb79-d53a54ae95d1" : {
+    "eventId" : "0ad4f44b-d867-45a2-bb79-d53a54ae95d1",
+    "timestamp" : 1798018717479,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018717479,
+    "sequence" : 174
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018454676::f4d5fddf-65c5-4d24-8a3c-c51c376f0bf1" : {
+    "eventId" : "f4d5fddf-65c5-4d24-8a3c-c51c376f0bf1",
+    "timestamp" : 1798018454676,
+    "message" : "<-- GET /api/clouds",
+    "ingestionTime" : 1798018454683,
+    "sequence" : 120
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406397::dfe0fa43-1940-4bb5-8763-bf4080bc5258" : {
+    "eventId" : "dfe0fa43-1940-4bb5-8763-bf4080bc5258",
+    "timestamp" : 1798018406397,
+    "message" : "<-- GET /api/clouds",
+    "ingestionTime" : 1798018406398,
+    "sequence" : 21
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018754087::fc9df0d9-0a77-415c-baa5-061d2f4ed447" : {
+    "eventId" : "fc9df0d9-0a77-415c-baa5-061d2f4ed447",
+    "timestamp" : 1798018754087,
+    "message" : "--> GET /api/clouds/aws/services/sns/schema \u001B[32m200\u001B[0m 9ms",
+    "ingestionTime" : 1798018754087,
+    "sequence" : 205
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837437::b3bef946-96a0-46f7-a78b-7c1760d4ff41" : {
+    "eventId" : "b3bef946-96a0-46f7-a78b-7c1760d4ff41",
+    "timestamp" : 1798018837437,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018837438,
+    "sequence" : 237
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018758224::28791600-8857-41a4-a2be-13211aa50468" : {
+    "eventId" : "28791600-8857-41a4-a2be-13211aa50468",
+    "timestamp" : 1798018758224,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 15ms",
+    "ingestionTime" : 1798018758224,
+    "sequence" : 211
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410018::c93192f6-a878-47b8-b6ae-ff16e01dab00" : {
+    "eventId" : "c93192f6-a878-47b8-b6ae-ff16e01dab00",
+    "timestamp" : 1798018410018,
+    "message" : "<-- GET /api/clouds/aws/services/nosql/resources",
+    "ingestionTime" : 1798018410018,
+    "sequence" : 50
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410035::cbb60a77-4eb2-437a-af17-1080b1075704" : {
+    "eventId" : "cbb60a77-4eb2-437a-af17-1080b1075704",
+    "timestamp" : 1798018410035,
+    "message" : "<-- GET /api/clouds/aws/services/analytics/resources",
+    "ingestionTime" : 1798018410035,
+    "sequence" : 54
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018747848::c5d2692f-66d7-41a2-8aaa-bcf80d5db2a2" : {
+    "eventId" : "c5d2692f-66d7-41a2-8aaa-bcf80d5db2a2",
+    "timestamp" : 1798018747848,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018747849,
+    "sequence" : 200
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018727839::fa49bbf7-c611-4d0f-9b35-f9b9817160d4" : {
+    "eventId" : "fa49bbf7-c611-4d0f-9b35-f9b9817160d4",
+    "timestamp" : 1798018727839,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 8ms",
+    "ingestionTime" : 1798018727839,
+    "sequence" : 179
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701765::f5aa3af5-9550-4598-bc4a-fa2c743ef631" : {
+    "eventId" : "f5aa3af5-9550-4598-bc4a-fa2c743ef631",
+    "timestamp" : 1798018701765,
+    "message" : "--> GET /assets/react-vendor-0vHIRx37.js \u001B[32m200\u001B[0m 68ms",
+    "ingestionTime" : 1798018701765,
+    "sequence" : 149
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408676::d50d759d-06ac-453a-a127-296dd32fc79b" : {
+    "eventId" : "d50d759d-06ac-453a-a127-296dd32fc79b",
+    "timestamp" : 1798018408676,
+    "message" : "--> GET /api/clouds/aws/services/registry/resources \u001B[32m200\u001B[0m 1s",
+    "ingestionTime" : 1798018408676,
+    "sequence" : 40
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018420557::3c515e93-8519-41a6-ac11-3cb609fa6338" : {
+    "eventId" : "3c515e93-8519-41a6-ac11-3cb609fa6338",
+    "timestamp" : 1798018420557,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 16ms",
+    "ingestionTime" : 1798018420558,
+    "sequence" : 119
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018702892::32c04506-8248-43a5-8fa9-9ad4eca5b60e" : {
+    "eventId" : "32c04506-8248-43a5-8fa9-9ad4eca5b60e",
+    "timestamp" : 1798018702892,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources?search=",
+    "ingestionTime" : 1798018702892,
+    "sequence" : 162
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408677::f12a48dc-0819-423b-b32d-b47d4480fcc9" : {
+    "eventId" : "f12a48dc-0819-423b-b32d-b47d4480fcc9",
+    "timestamp" : 1798018408677,
+    "message" : "<-- GET /api/clouds/aws/services/dsql/resources",
+    "ingestionTime" : 1798018408677,
+    "sequence" : 41
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701765::ddf3fd72-c76b-4426-89ec-09c8e5fd8255" : {
+    "eventId" : "ddf3fd72-c76b-4426-89ec-09c8e5fd8255",
+    "timestamp" : 1798018701765,
+    "message" : "--> GET /assets/query-vendor-OmKPv3RR.js \u001B[32m200\u001B[0m 59ms",
+    "ingestionTime" : 1798018701765,
+    "sequence" : 147
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701765::48428ad6-8e6a-403c-921b-931c431c1006" : {
+    "eventId" : "48428ad6-8e6a-403c-921b-931c431c1006",
+    "timestamp" : 1798018701765,
+    "message" : "--> GET /assets/rolldown-runtime-WkwZ5CU-.js \u001B[32m200\u001B[0m 68ms",
+    "ingestionTime" : 1798018701765,
+    "sequence" : 148
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410035::52af11de-9ae6-4b5f-81bf-c57532a58fb1" : {
+    "eventId" : "52af11de-9ae6-4b5f-81bf-c57532a58fb1",
+    "timestamp" : 1798018410035,
+    "message" : "--> GET /api/clouds/aws/services/datacatalog/resources \u001B[32m200\u001B[0m 470ms",
+    "ingestionTime" : 1798018410035,
+    "sequence" : 53
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018774824::0d532e1b-1bbd-4f31-bd94-b00d6a3a99d7" : {
+    "eventId" : "0d532e1b-1bbd-4f31-bd94-b00d6a3a99d7",
+    "timestamp" : 1798018774824,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources/hospital-records \u001B[32m200\u001B[0m 72ms",
+    "ingestionTime" : 1798018774825,
+    "sequence" : 227
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837460::40716787-681e-4569-aff3-1936acc20635" : {
+    "eventId" : "40716787-681e-4569-aff3-1936acc20635",
+    "timestamp" : 1798018837460,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources/hospital-records/objects?prefix= \u001B[32m200\u001B[0m 130ms",
+    "ingestionTime" : 1798018837460,
+    "sequence" : 245
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837452::ea58660a-6058-4243-905e-93d3e0468c0a" : {
+    "eventId" : "ea58660a-6058-4243-905e-93d3e0468c0a",
+    "timestamp" : 1798018837452,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources/hospital-records",
+    "ingestionTime" : 1798018837453,
+    "sequence" : 241
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018732004::aceed2df-48c7-47a3-b55f-cd04244ae9dd" : {
+    "eventId" : "aceed2df-48c7-47a3-b55f-cd04244ae9dd",
+    "timestamp" : 1798018732004,
+    "message" : "--> GET /api/clouds/aws/services/messaging/resources/ERStaffQueue \u001B[32m200\u001B[0m 540ms",
+    "ingestionTime" : 1798018732004,
+    "sequence" : 187
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408676::9ebb0800-0bc9-4504-a866-673f5cde9912" : {
+    "eventId" : "9ebb0800-0bc9-4504-a866-673f5cde9912",
+    "timestamp" : 1798018408676,
+    "message" : "--> GET /api/clouds/aws/services/containers/resources \u001B[32m200\u001B[0m 895ms",
+    "ingestionTime" : 1798018408676,
+    "sequence" : 38
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018699741::91944fe6-f20e-45b4-a07c-e8d31cc877ec" : {
+    "eventId" : "91944fe6-f20e-45b4-a07c-e8d31cc877ec",
+    "timestamp" : 1798018699741,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 854ms",
+    "ingestionTime" : 1798018699741,
+    "sequence" : 135
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018412156::e90ac07a-fe44-44b1-b356-5c37a80485ae" : {
+    "eventId" : "e90ac07a-fe44-44b1-b356-5c37a80485ae",
+    "timestamp" : 1798018412156,
+    "message" : "--> GET /api/clouds/aws/services/cdn/resources \u001B[32m200\u001B[0m 778ms",
+    "ingestionTime" : 1798018412156,
+    "sequence" : 66
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018416092::31adb277-30bc-400a-9d34-5e0de2eb93a8" : {
+    "eventId" : "31adb277-30bc-400a-9d34-5e0de2eb93a8",
+    "timestamp" : 1798018416092,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources?search= \u001B[32m200\u001B[0m 39ms",
+    "ingestionTime" : 1798018416092,
+    "sequence" : 117
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018414956::54126afc-77f4-4b27-9d3f-337e2784b368" : {
+    "eventId" : "54126afc-77f4-4b27-9d3f-337e2784b368",
+    "timestamp" : 1798018414956,
+    "message" : "--> GET /api/clouds/aws/services/logs/resources \u001B[32m200\u001B[0m 480ms",
+    "ingestionTime" : 1798018414958,
+    "sequence" : 103
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701767::716b5236-6092-41e9-ac11-5c9e6f1cea61" : {
+    "eventId" : "716b5236-6092-41e9-ac11-5c9e6f1cea61",
+    "timestamp" : 1798018701767,
+    "message" : "--> GET /api/clouds/aws/services/storage/schema \u001B[32m200\u001B[0m 0ms",
+    "ingestionTime" : 1798018701767,
+    "sequence" : 157
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018727836::4c45594b-ec65-417d-a234-3b4fbd9b6448" : {
+    "eventId" : "4c45594b-ec65-417d-a234-3b4fbd9b6448",
+    "timestamp" : 1798018727836,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018727836,
+    "sequence" : 178
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018407593::601aa1e8-b35d-4c71-9e17-d3ec096776ec" : {
+    "eventId" : "601aa1e8-b35d-4c71-9e17-d3ec096776ec",
+    "timestamp" : 1798018407593,
+    "message" : "<-- GET /api/clouds/aws/services/compute/resources",
+    "ingestionTime" : 1798018407593,
+    "sequence" : 26
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018735087::5b7bff3e-1407-40a4-b6ff-ed836cb73420" : {
+    "eventId" : "5b7bff3e-1407-40a4-b6ff-ed836cb73420",
+    "timestamp" : 1798018735087,
+    "message" : "--> GET /api/clouds/aws/services/messaging/resources/ERStaffQueue \u001B[32m200\u001B[0m 51ms",
+    "ingestionTime" : 1798018735087,
+    "sequence" : 194
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018407594::ba5f87a1-94a9-4d87-b318-d877386deb28" : {
+    "eventId" : "ba5f87a1-94a9-4d87-b318-d877386deb28",
+    "timestamp" : 1798018407594,
+    "message" : "<-- GET /api/clouds/aws/services/containers/resources",
+    "ingestionTime" : 1798018407594,
+    "sequence" : 31
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410018::cefa44ab-fab8-4ac2-a748-ca883e0ef802" : {
+    "eventId" : "cefa44ab-fab8-4ac2-a748-ca883e0ef802",
+    "timestamp" : 1798018410018,
+    "message" : "--> GET /api/clouds/aws/services/filestorage/resources \u001B[32m200\u001B[0m 631ms",
+    "ingestionTime" : 1798018410018,
+    "sequence" : 49
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018415024::a79caa1c-b172-4d0b-ac11-587bc1a79358" : {
+    "eventId" : "a79caa1c-b172-4d0b-ac11-587bc1a79358",
+    "timestamp" : 1798018415024,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018415024,
+    "sequence" : 107
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018400602::b2cd0ca7-cf14-46ef-a60a-699097454812" : {
+    "eventId" : "b2cd0ca7-cf14-46ef-a60a-699097454812",
+    "timestamp" : 1798018400602,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018400603,
+    "sequence" : 2
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410037::b18332b3-0023-40f2-a0c6-c273a0ef65f8" : {
+    "eventId" : "b18332b3-0023-40f2-a0c6-c273a0ef65f8",
+    "timestamp" : 1798018410037,
+    "message" : "<-- GET /api/clouds/aws/services/messaging/resources",
+    "ingestionTime" : 1798018410037,
+    "sequence" : 57
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018407594::e9f5863f-cd22-4486-a582-438edda1b36a" : {
+    "eventId" : "e9f5863f-cd22-4486-a582-438edda1b36a",
+    "timestamp" : 1798018407594,
+    "message" : "<-- GET /api/clouds/aws/services/sagemaker/resources",
+    "ingestionTime" : 1798018407594,
+    "sequence" : 30
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018713269::185dd65c-7889-4f3e-b103-c6deb3ad4a91" : {
+    "eventId" : "185dd65c-7889-4f3e-b103-c6deb3ad4a91",
+    "timestamp" : 1798018713269,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 4ms",
+    "ingestionTime" : 1798018713269,
+    "sequence" : 173
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410017::cba43f63-633a-47bf-bacd-f576ddb61419" : {
+    "eventId" : "cba43f63-633a-47bf-bacd-f576ddb61419",
+    "timestamp" : 1798018410017,
+    "message" : "--> GET /api/clouds/aws/services/dsql/resources \u001B[32m200\u001B[0m 351ms",
+    "ingestionTime" : 1798018410018,
+    "sequence" : 48
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018788167::a5012dca-cc8f-4a17-bd4a-1b499ac779e8" : {
+    "eventId" : "a5012dca-cc8f-4a17-bd4a-1b499ac779e8",
+    "timestamp" : 1798018788167,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018788169,
+    "sequence" : 232
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018420546::1c1a7918-900d-4c95-8be9-4b65616f7e55" : {
+    "eventId" : "1c1a7918-900d-4c95-8be9-4b65616f7e55",
+    "timestamp" : 1798018420546,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018420547,
+    "sequence" : 118
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018735078::afb94c50-a89f-4b83-8899-a3c1953e8566" : {
+    "eventId" : "afb94c50-a89f-4b83-8899-a3c1953e8566",
+    "timestamp" : 1798018735078,
+    "message" : "<-- GET /api/clouds/aws/services/messaging/resources?search=",
+    "ingestionTime" : 1798018735079,
+    "sequence" : 192
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413714::c18e2792-e2bd-4510-b89d-ca56faec1304" : {
+    "eventId" : "c18e2792-e2bd-4510-b89d-ca56faec1304",
+    "timestamp" : 1798018413714,
+    "message" : "<-- GET /api/clouds/aws/services/configuration/resources",
+    "ingestionTime" : 1798018413715,
+    "sequence" : 83
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018738210::fc560885-1a23-4f68-a68b-f2d48edc6b9d" : {
+    "eventId" : "fc560885-1a23-4f68-a68b-f2d48edc6b9d",
+    "timestamp" : 1798018738210,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018738210,
+    "sequence" : 196
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406395::9542bfa3-efbe-44b6-991f-3b71dc988094" : {
+    "eventId" : "9542bfa3-efbe-44b6-991f-3b71dc988094",
+    "timestamp" : 1798018406395,
+    "message" : "--> GET /assets/query-vendor-OmKPv3RR.js \u001B[32m200\u001B[0m 13ms",
+    "ingestionTime" : 1798018406395,
+    "sequence" : 15
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018702923::838ff67f-f477-43dd-9d11-785331fd4936" : {
+    "eventId" : "838ff67f-f477-43dd-9d11-785331fd4936",
+    "timestamp" : 1798018702923,
+    "message" : "--> GET /assets/floci-black-BZXfF1vs.svg \u001B[32m200\u001B[0m 36ms",
+    "ingestionTime" : 1798018702924,
+    "sequence" : 165
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018754092::3961b17e-b207-4ef5-9484-369392d02cbb" : {
+    "eventId" : "3961b17e-b207-4ef5-9484-369392d02cbb",
+    "timestamp" : 1798018754092,
+    "message" : "--> GET /api/clouds/aws/services/sns/resources?search= \u001B[32m200\u001B[0m 97ms",
+    "ingestionTime" : 1798018754093,
+    "sequence" : 207
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018415022::c3403ea6-6bbd-4750-a33b-eb6eb643a4d4" : {
+    "eventId" : "c3403ea6-6bbd-4750-a33b-eb6eb643a4d4",
+    "timestamp" : 1798018415022,
+    "message" : "--> GET /api/clouds/aws/services/identity/resources \u001B[32m200\u001B[0m 2s",
+    "ingestionTime" : 1798018415022,
+    "sequence" : 106
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018735084::2c9acd2f-1a98-40af-8571-06ec90454eea" : {
+    "eventId" : "2c9acd2f-1a98-40af-8571-06ec90454eea",
+    "timestamp" : 1798018735084,
+    "message" : "<-- GET /api/clouds/aws/services/messaging/resources/ERStaffQueue",
+    "ingestionTime" : 1798018735084,
+    "sequence" : 193
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406391::32aff3a6-cc55-42b0-b77c-6dd2f5f67b7e" : {
+    "eventId" : "32aff3a6-cc55-42b0-b77c-6dd2f5f67b7e",
+    "timestamp" : 1798018406391,
+    "message" : "--> GET /assets/ui-vendor-5Ac1Yglj.js \u001B[32m200\u001B[0m 8ms",
+    "ingestionTime" : 1798018406391,
+    "sequence" : 11
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406391::4e566327-b7a8-4344-801f-a233bfee1106" : {
+    "eventId" : "4e566327-b7a8-4344-801f-a233bfee1106",
+    "timestamp" : 1798018406391,
+    "message" : "<-- GET /assets/ui-vendor-5Ac1Yglj.js",
+    "ingestionTime" : 1798018406391,
+    "sequence" : 10
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410017::edf7c871-aa72-46da-bde6-6aa84f2846dc" : {
+    "eventId" : "edf7c871-aa72-46da-bde6-6aa84f2846dc",
+    "timestamp" : 1798018410017,
+    "message" : "--> GET /api/clouds/aws/services/cache/resources \u001B[32m200\u001B[0m 279ms",
+    "ingestionTime" : 1798018410017,
+    "sequence" : 47
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701766::d13fbbfe-4dc4-41cd-b6d2-7aee9e919fbb" : {
+    "eventId" : "d13fbbfe-4dc4-41cd-b6d2-7aee9e919fbb",
+    "timestamp" : 1798018701766,
+    "message" : "--> GET /assets/cloudProxyClient-QmRvveNl.js \u001B[32m200\u001B[0m 188ms",
+    "ingestionTime" : 1798018701766,
+    "sequence" : 151
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701772::cbf8da53-4611-4c0f-859b-a177e41400f6" : {
+    "eventId" : "cbf8da53-4611-4c0f-859b-a177e41400f6",
+    "timestamp" : 1798018701772,
+    "message" : "<-- GET /api/clouds",
+    "ingestionTime" : 1798018701772,
+    "sequence" : 160
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018773786::9d936cfc-0355-4c56-aa11-8020b905e6da" : {
+    "eventId" : "9d936cfc-0355-4c56-aa11-8020b905e6da",
+    "timestamp" : 1798018773786,
+    "message" : "--> GET /api/clouds/aws/services/storage/schema \u001B[32m200\u001B[0m 0ms",
+    "ingestionTime" : 1798018773786,
+    "sequence" : 220
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408675::c77abe69-51ea-4b40-8eb2-8e2b6ba38226" : {
+    "eventId" : "c77abe69-51ea-4b40-8eb2-8e2b6ba38226",
+    "timestamp" : 1798018408675,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources",
+    "ingestionTime" : 1798018408675,
+    "sequence" : 35
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413723::88f925fe-3161-4482-b567-54d3cd738f28" : {
+    "eventId" : "88f925fe-3161-4482-b567-54d3cd738f28",
+    "timestamp" : 1798018413723,
+    "message" : "<-- GET /api/clouds/aws/services/organizations/resources",
+    "ingestionTime" : 1798018413724,
+    "sequence" : 85
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413717::5db5e942-97ff-4be3-99da-c2c9186e6502" : {
+    "eventId" : "5db5e942-97ff-4be3-99da-c2c9186e6502",
+    "timestamp" : 1798018413717,
+    "message" : "<-- GET /api/clouds/aws/services/cicd/resources",
+    "ingestionTime" : 1798018413717,
+    "sequence" : 84
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410035::ccb48d01-fb29-46e5-bfd3-f306a7053a85" : {
+    "eventId" : "ccb48d01-fb29-46e5-bfd3-f306a7053a85",
+    "timestamp" : 1798018410035,
+    "message" : "<-- GET /api/clouds/aws/services/networking/resources",
+    "ingestionTime" : 1798018410035,
+    "sequence" : 55
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701767::684211e4-65bd-4c57-9e66-7f2243d2379a" : {
+    "eventId" : "684211e4-65bd-4c57-9e66-7f2243d2379a",
+    "timestamp" : 1798018701767,
+    "message" : "<-- GET /api/clouds/aws/services/storage/schema",
+    "ingestionTime" : 1798018701767,
+    "sequence" : 156
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406394::1d535b62-7f9c-447f-8c89-a2439061c8f8" : {
+    "eventId" : "1d535b62-7f9c-447f-8c89-a2439061c8f8",
+    "timestamp" : 1798018406394,
+    "message" : "<-- GET /assets/query-vendor-OmKPv3RR.js",
+    "ingestionTime" : 1798018406395,
+    "sequence" : 13
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408673::ae23b49a-7ee7-44e9-b404-dfd9ae2c9851" : {
+    "eventId" : "ae23b49a-7ee7-44e9-b404-dfd9ae2c9851",
+    "timestamp" : 1798018408673,
+    "message" : "--> GET /api/clouds/aws/services/compute/resources \u001B[32m200\u001B[0m 900ms",
+    "ingestionTime" : 1798018408673,
+    "sequence" : 33
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018414938::24018419-16db-497d-b6a7-38dd9a00c8cd" : {
+    "eventId" : "24018419-16db-497d-b6a7-38dd9a00c8cd",
+    "timestamp" : 1798018414938,
+    "message" : "--> GET /api/clouds/aws/services/certificates/resources \u001B[32m200\u001B[0m 462ms",
+    "ingestionTime" : 1798018414941,
+    "sequence" : 96
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018743758::b9220bec-cd5c-40e9-a623-d393fa2e3c26" : {
+    "eventId" : "b9220bec-cd5c-40e9-a623-d393fa2e3c26",
+    "timestamp" : 1798018743758,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018743758,
+    "sequence" : 198
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018763392::6d69544c-087d-456a-b0c4-38f0b29446a9" : {
+    "eventId" : "6d69544c-087d-456a-b0c4-38f0b29446a9",
+    "timestamp" : 1798018763392,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018763392,
+    "sequence" : 212
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408677::78aec218-f598-4546-8adc-35e5069f266d" : {
+    "eventId" : "78aec218-f598-4546-8adc-35e5069f266d",
+    "timestamp" : 1798018408677,
+    "message" : "<-- GET /api/clouds/aws/services/cache/resources",
+    "ingestionTime" : 1798018408677,
+    "sequence" : 42
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018713266::d2bbea7d-07de-4c41-af0c-077c8e616f6a" : {
+    "eventId" : "d2bbea7d-07de-4c41-af0c-077c8e616f6a",
+    "timestamp" : 1798018713266,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018713267,
+    "sequence" : 172
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406395::98619d35-d4cf-4ff2-8523-8863ed300ddd" : {
+    "eventId" : "98619d35-d4cf-4ff2-8523-8863ed300ddd",
+    "timestamp" : 1798018406395,
+    "message" : "<-- GET /assets/react-vendor-0vHIRx37.js",
+    "ingestionTime" : 1798018406396,
+    "sequence" : 16
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018414950::5cb6fd29-c09e-4caf-a42b-b67c4c369883" : {
+    "eventId" : "5cb6fd29-c09e-4caf-a42b-b67c4c369883",
+    "timestamp" : 1798018414950,
+    "message" : "<-- GET /api/clouds/aws/services/cloudwatch/resources",
+    "ingestionTime" : 1798018414950,
+    "sequence" : 101
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018773788::9b29a432-86a7-4470-b55f-a4021971e5c6" : {
+    "eventId" : "9b29a432-86a7-4470-b55f-a4021971e5c6",
+    "timestamp" : 1798018773788,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018773788,
+    "sequence" : 222
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018699740::50f4df1e-28c6-4b04-b070-7ba680c5e531" : {
+    "eventId" : "50f4df1e-28c6-4b04-b070-7ba680c5e531",
+    "timestamp" : 1798018699740,
+    "message" : "--> GET /api/clouds/aws/services/storage/schema \u001B[32m200\u001B[0m 15ms",
+    "ingestionTime" : 1798018699740,
+    "sequence" : 134
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701761::80aa5363-f823-4ee8-a111-8ead46e50ab7" : {
+    "eventId" : "80aa5363-f823-4ee8-a111-8ead46e50ab7",
+    "timestamp" : 1798018701761,
+    "message" : "<-- GET /assets/cloudProxyClient-QmRvveNl.js",
+    "ingestionTime" : 1798018701764,
+    "sequence" : 145
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018738211::4cffb26e-381d-4e0c-9cd4-7a798a9d4d1a" : {
+    "eventId" : "4cffb26e-381d-4e0c-9cd4-7a798a9d4d1a",
+    "timestamp" : 1798018738211,
+    "message" : "--> GET /api/clouds/aws/status \u001B[32m200\u001B[0m 23ms",
+    "ingestionTime" : 1798018738211,
+    "sequence" : 197
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018699740::3d465841-06a7-4c5f-aae5-e40851167767" : {
+    "eventId" : "3d465841-06a7-4c5f-aae5-e40851167767",
+    "timestamp" : 1798018699740,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources?search=",
+    "ingestionTime" : 1798018699740,
+    "sequence" : 132
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018412177::8a1c27ae-0349-492c-9c66-129f62690d66" : {
+    "eventId" : "8a1c27ae-0349-492c-9c66-129f62690d66",
+    "timestamp" : 1798018412177,
+    "message" : "<-- GET /api/clouds/aws/services/events/resources",
+    "ingestionTime" : 1798018412177,
+    "sequence" : 68
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018414951::4a6ebfcf-a2b8-4b80-87fe-6c96d635e473" : {
+    "eventId" : "4a6ebfcf-a2b8-4b80-87fe-6c96d635e473",
+    "timestamp" : 1798018414951,
+    "message" : "--> GET /api/clouds/aws/services/paymentcryptography/resources \u001B[32m200\u001B[0m 712ms",
+    "ingestionTime" : 1798018414955,
+    "sequence" : 102
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018408677::6e977e60-46e6-46a3-a7cc-24958e830430" : {
+    "eventId" : "6e977e60-46e6-46a3-a7cc-24958e830430",
+    "timestamp" : 1798018408677,
+    "message" : "<-- GET /api/clouds/aws/services/search/resources",
+    "ingestionTime" : 1798018408677,
+    "sequence" : 44
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018406397::c964599e-62c2-44b1-a53e-5713437e25f1" : {
+    "eventId" : "c964599e-62c2-44b1-a53e-5713437e25f1",
+    "timestamp" : 1798018406397,
+    "message" : "<-- GET /api/clouds/aws/services",
+    "ingestionTime" : 1798018406397,
+    "sequence" : 20
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413781::2917e9ac-1a82-4167-aaa8-ee661e5b3b1e" : {
+    "eventId" : "2917e9ac-1a82-4167-aaa8-ee661e5b3b1e",
+    "timestamp" : 1798018413781,
+    "message" : "<-- GET /api/clouds/aws/services/certificates/resources",
+    "ingestionTime" : 1798018413782,
+    "sequence" : 94
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018414945::3846ef54-9099-4459-8d94-b54e73e62878" : {
+    "eventId" : "3846ef54-9099-4459-8d94-b54e73e62878",
+    "timestamp" : 1798018414945,
+    "message" : "<-- GET /api/clouds/aws/services/parameters/resources",
+    "ingestionTime" : 1798018414945,
+    "sequence" : 98
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018700771::4ad6a602-dbf1-47ba-bb57-e66f0b2cb9a1" : {
+    "eventId" : "4ad6a602-dbf1-47ba-bb57-e66f0b2cb9a1",
+    "timestamp" : 1798018700771,
+    "message" : "--> GET /api/clouds/aws/services/storage/resources?search= \u001B[32m200\u001B[0m 1s",
+    "ingestionTime" : 1798018700771,
+    "sequence" : 139
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018706051::d704fa6e-678c-4685-b538-acf88d61a41f" : {
+    "eventId" : "d704fa6e-678c-4685-b538-acf88d61a41f",
+    "timestamp" : 1798018706051,
+    "message" : "<-- GET /api/clouds/aws/services/storage/resources/hospital-records/objects?prefix=",
+    "ingestionTime" : 1798018706054,
+    "sequence" : 166
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018701753::9aa9c5c7-a473-42de-9723-347017a77fe3" : {
+    "eventId" : "9aa9c5c7-a473-42de-9723-347017a77fe3",
+    "timestamp" : 1798018701753,
+    "message" : "<-- GET /assets/index-9YlFerFI.css",
+    "ingestionTime" : 1798018701756,
+    "sequence" : 144
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018416090::595b6875-e0e5-4c2d-a682-426da9199a9d" : {
+    "eventId" : "595b6875-e0e5-4c2d-a682-426da9199a9d",
+    "timestamp" : 1798018416090,
+    "message" : "--> GET /api/clouds/aws/services/kms/resources \u001B[32m200\u001B[0m 2s",
+    "ingestionTime" : 1798018416090,
+    "sequence" : 115
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018837440::715bc3d4-5a6f-4b80-95d8-1d98a16ecda9" : {
+    "eventId" : "715bc3d4-5a6f-4b80-95d8-1d98a16ecda9",
+    "timestamp" : 1798018837440,
+    "message" : "<-- GET /api/clouds/aws/services/storage/schema",
+    "ingestionTime" : 1798018837440,
+    "sequence" : 238
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018733031::48fd59cc-c5d3-47e3-b932-5757ea699053" : {
+    "eventId" : "48fd59cc-c5d3-47e3-b932-5757ea699053",
+    "timestamp" : 1798018733031,
+    "message" : "<-- GET /api/clouds/aws/status",
+    "ingestionTime" : 1798018733031,
+    "sequence" : 188
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018754084::a7b849f1-eea8-473f-a31d-fe6506dcf925" : {
+    "eventId" : "a7b849f1-eea8-473f-a31d-fe6506dcf925",
+    "timestamp" : 1798018754084,
+    "message" : "<-- GET /api/clouds/aws/services/sns/schema",
+    "ingestionTime" : 1798018754084,
+    "sequence" : 204
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018410038::e5caee09-d8ed-4802-b0a3-24b05d3893ec" : {
+    "eventId" : "e5caee09-d8ed-4802-b0a3-24b05d3893ec",
+    "timestamp" : 1798018410038,
+    "message" : "<-- GET /api/clouds/aws/services/streams/resources",
+    "ingestionTime" : 1798018410038,
+    "sequence" : 65
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413748::6ac5f5da-2a63-405f-ba33-361c23272759" : {
+    "eventId" : "6ac5f5da-2a63-405f-ba33-361c23272759",
+    "timestamp" : 1798018413748,
+    "message" : "<-- GET /api/clouds/aws/services/cognito/resources",
+    "ingestionTime" : 1798018413757,
+    "sequence" : 88
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86::001798018413705::bdf782f3-3e9c-4f60-8b2c-6645ee77dcea" : {
+    "eventId" : "bdf782f3-3e9c-4f60-8b2c-6645ee77dcea",
+    "timestamp" : 1798018413705,
+    "message" : "--> GET /api/clouds/aws/services/workflows/resources \u001B[32m200\u001B[0m 404ms",
+    "ingestionTime" : 1798018413705,
+    "sequence" : 81
+  }
+}

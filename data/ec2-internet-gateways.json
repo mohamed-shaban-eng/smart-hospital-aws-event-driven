@@ -1,0 +1,12 @@
+{
+  "000000000000/us-east-1::igw-35c8539bd76935e99" : {
+    "internetGatewayId" : "igw-35c8539bd76935e99",
+    "ownerId" : "000000000000",
+    "region" : "us-east-1",
+    "attachments" : [ {
+      "vpcId" : "vpc-fb39587624bc3ffaa",
+      "state" : "available"
+    } ],
+    "tags" : [ ]
+  }
+}

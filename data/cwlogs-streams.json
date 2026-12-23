@@ -1,0 +1,12 @@
+{
+  "000000000000/us-east-1::/floci/ui::2026/12/23/db17bf86" : {
+    "logGroupName" : "/floci/ui",
+    "logStreamName" : "2026/12/23/db17bf86",
+    "createdTime" : 1798018396308,
+    "firstEventTimestamp" : 1798018400542,
+    "lastEventTimestamp" : 1798018837464,
+    "lastIngestionTime" : 1798018837465,
+    "uploadSequenceToken" : "08ca4d15-da5c-4a12-abf3-30b4b5e3b1c8",
+    "storedBytes" : 19872
+  }
+}
